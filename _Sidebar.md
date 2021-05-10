@@ -1,6 +1,16 @@
 * [Home](./)
-* [Top bar](./Top-bar)
-* [Metadata search](./Metadata-search)
-* [Variant search](./Variant-search)
-* [Results visualization](./Results-visualization)
-* [Example queries](./Example-queries)
+* [Sequence population search](./Sequence-population-search)
+* [Epitope search](./Epitope-search)
+    * [Mode 1: Custom epitopes](Custom-epitopes)
+    * [Mode 2: IEDB Epitopes without variants count](Epitopes-without-count])
+    * [Mode 3: IEDB Epitopes with variants count](Epitopes-with-count])
+* [Use Cases](./Use-cases)
+    * [Use case 1](Use-case-1)
+    * [Use case 2](Use-case-2)
+    * [Use case 3](Use-case-3)
+* [Disclaimer](Disclaimer)
+* [What we support](What-we-support)
+* [External software](External-software)
+
+
+
