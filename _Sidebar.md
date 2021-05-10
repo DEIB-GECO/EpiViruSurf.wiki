@@ -1,0 +1,6 @@
+* [Home](./)
+* [Top bar](./Top-bar)
+* [Metadata search](./Metadata-search)
+* [Variant search](./Variant-search)
+* [Results visualization](./Results-visualization)
+* [Example queries](./Example-queries)
