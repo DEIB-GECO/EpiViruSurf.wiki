@@ -95,19 +95,4 @@ By means of complex search queries over our database it is possible to help viru
 See [Example queries](Example-queries) page to see both simple examples and more advanced examples inspired by recent research works.
 
 
-### Additional Information
-If you are interested in our data integration pipeline, which builds the database that feeds ViruSurf, please refer to [ViruSurf Downloader](https://github.com/acanakoglu/virusurf_downloader) project.
-
-Please be aware that the data repository and interface are undergoing continuous improvements and new data ingestion. Therefore the documentation hereby provided may at times provide outdated information, counts or figures. We apologize in advance for such misalignments, which in any case should not compromise the clarity of this introductory guide.
-
-### Website's browser compatibility
-| OS Version | Chrome | Firefox | Microsoft Edge | Safari | Opera |
-| --- | --- | --- | --- | --- |  --- |
-| Linux	CentOS 7 | 74.0.3729.169 | 67.0 | n/a | n/a | not tested |
-| MacOS	Mojave | 74.0.3729.169 | 67.0 | n/a | 12.1.1 | 60.0.3255.160 |
-| Windows 10 | 74.0.3729.169 | 67.0 | not compatible (up to 18) | n/a | not tested |
-
-Note that IE11 and Safari 9 are supported only with polyfill, while IE9 / IE10 are not supported.
-
-
 
