@@ -1,24 +1,75 @@
-[**EpiSurf**](http://gmql.eu/episurf/) is an integrated search server for virus sequences and their variants.
+[**EpiSurf**](http://gmql.eu/episurf/)is a Web application for selecting viral
+populations of interest and then analyzing how their
+amino acid changes are distributed throughout epitopes.
+
 Welcome to the Wiki Page of our project!
 
 ### Which need are we addressing?
 The pandemic outbreak of the coronavirus disease COVID-19, caused by the virus species SARS-CoV2, has created unprecedented attention towards the genetic mechanisms of viruses. The sudden outbreak has also shown that the research community is generally unprepared to face pandemic crises in a number of aspects, including well-organized databases and search systems. We respond to such urgent need by means of a novel repository and search system collecting virus sequences and their properties, so as to facilitate current and future research studies.
 
 ### What is our background?
-We are driven by the [Viral Conceptual Model (VCM)](https://www.biorxiv.org/content/10.1101/2020.04.29.067637v3) (submitted, ER Conference 2020), which was developed by interviewing a variety of experts of the various aspects of virus research (including clinicians,  epidemiological experts, drug and vaccine developers). We have previously proposed another [conceptual model focused on human genomics](https://doi.org/10.1007/978-3-319-69904-2_26) (ER Conference 2017). We next developed and implemented a [pipeline for genomic data integration](https://ieeexplore.ieee.org/document/9104916) (IEEE-ACM TCBB 2020) and built a database for genomic sequences, searchable through the [GenoSurf Web Interface](https://doi.org/10.1093/database/baz132) (Database 2019) [http://gmql.eu/genosurf/](http://gmql.eu/genosurf/). Thanks to such previous knowledge in human genomics, we have been able to rapidly design VCM and then deploy ViruSurf.
+Thanks to our previous knowledge in human genomics (documented with our
+[conceptual model focused on human genomics](https://doi.org/10.1007/978-3-319-69904-2_26), 
+[pipeline for genomic data integration](https://ieeexplore.ieee.org/document/9104916), 
+and database for genomic sequences, searchable through the [GenoSurf Web Interface](https://doi.org/10.1093/database/baz132)),
+we have been able to rapidly design corresponding systems for the domain of viral genomics.
+
+In April 2020, we proposed the [Viral Conceptual Model (VCM)](https://doi.org/10.1007/978-3-030-62522-1_29), 
+which was developed by interviewing a variety of experts of the various aspects of virus research 
+(including clinicians, epidemiologists, drug and vaccine developers). 
+In August 2020, we produced the corresponding curated database [ViruSurf](https://doi.org/10.1093/nar/gkaa846) [http://gmql.eu/virusurf/](http://gmql.eu/virusurf/), which integrates viral sequences from NCBI GenBank, RefSeq, COG-UK, NMDC and has a special endpoint for data deposited into GISAID [http://gmql.eu/virusurf_gisaid/](http://geco.deib.polimi.it/virusurf_gisaid/).
+In Spring 2021, we are proposing EpiSurf [http://gmql.eu/episurf/](http://gmql.eu/episurf/), 
+an instrument that supports user-friendly testing of epitope
+conservancy within selected populations of interest,
+which can be of uttermost relevance for designing
+vaccines, drugs, or serological assays.
+
 
 ### What is the schema of our database?
-The schema is general and applies to any virus. The sequence of the virus is the central information; sequences are analyzed from a biological perspective describing the virus species and the host environment, a technological perspective describing the sequencing technology, an organizational perspective describing the project which was responsible for producing the sequence, and an analytical perspective describing properties of the sequence, such as known annotations and variants. Annotations include known genes, coding and untranslated regions, and so on. Variants are extracted by performing data analysis and include both nucleotide variants - with respect to the reference sequence for the specific species - with their impact, and amino acid variants related to the genes.
+The database schema is partially
+inherited from [ViruSurf](https://doi.org/10.1093/nar/gkaa846). It contains a central table
+describing the SEQUENCE, featuring several characterizing
+attributes, and described by four perspectives, marked in the
+figure with different colors:
+1. The Biological perspective (including the VIRUS and
+HOSTSAMPLE tables) is concerned with the virus species
+characterization and the host organism, including the
+temporal/spatial information regarding the extraction of the
+biological sample.
+1. The Technological perspective (EXPERIMENTTYPE table)
+describes the sequencing method.
+1. The Organizational perspective (SEQUENCINGPROJECT
+table) describes the project producing each sequence.
+1. The Analytical perspective provides annotations for
+specific sub-sequences and characterizes the variants in
+the nucleotide sequence and in the amino acid sequence.
+It includes the ANNOTATION, AMINOACIDVARIANT,
+NUCLEOTIDEVARIANT and VARIANTIMPACT tables.
+
+All tables have a numerical sequential primary key (PK),
+named _table_id_; we indicate with foreign keys (FK)
+the relationships from a non-key attribute to a primary key
+the attribute of a different table. 
+With respect to the previous
+database version, we added:
+
+1. The HOSTSPECIES table, a connector between the
+HOSTSAMPLE and the EPITOPE tables, representing the
+identification of the animal species both involved in the
+extraction of biological material to be sequenced and in the
+epitope design.
+1. The EPITOPE table, describing the epitopes extracted
+from IEDB, connected both to HOSTSPECIES and to the
+VIRUS table (present in the original ViruSurf schema).
+1. The EPITOPEFRAGMENT table, which contains the
+segments (identified by the epi fragment id) of non
+linear epitopes (each of which is contained within one
+comprehensive epitope, identified by epitope id). 
 
 <p align="center">
 <img src="images/logical_schema.png" width="700">
 </p>
 
-The schema was driven by the conceptual model shown below, which is an abstract representation, including entities with their properties and the interlinking relationships.
-
-<p align="center">
-<img src="images/vcm.png" width="550">
-</p>
 
 ### Which data do we provide? 
 Currently, ViruSurf includes sequences from GenBank of SARS-CoV2 and also some SARS-CoV sequences; the pipeline is completed and virus species will be progressively added next. For what concerns SARS-CoV2, we also include sequences from COG-UK. GenBank and COG-UK data are made publicly available and can be freely downloaded and re-distributed. Special arrangements have been agreed with GISAID, resulting in a GISAID-enabled version of ViruSurf, at http://gmql.eu/virusurf_gisaid/. Due to constraints imposed by GISAID, the database exposed in this version lacks the original sequences, certain metadata and nucleotide variants; moreover, GISAID requires their dataset not to be merged with other datasets. Hence, the two versions of ViruSurf should be used separately, and a certain amount of integration effort must be carried out by the user.
