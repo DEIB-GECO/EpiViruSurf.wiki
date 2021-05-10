@@ -17,7 +17,8 @@ We apologize in advance for such misalignments, which in any case should not com
 - Careful use for performances -
 For Mode 3 (USE IEDV EPITOPES WITH VARIANT COUNTS), 
 we discourage using the mode "USE IEDB EPITOPES WITH VARIANT COUNTS" with very big sets of sequences.
-For optimal functioning of EpiSurf, we suggest selecting on the order of thousands of sequences; please use metadata filters accordingly. 
-If the set is bigger, expect a slowdown!
-Beware that our system is optimized for checking the selected sequences on top of a limited number of epitopes (e.g., thousands of sequences over tens of epitopes)
+For optimal functioning of EpiSurf, we suggest selecting on the order of thousands of sequences; 
+please use metadata filters accordingly. If the set is bigger, expect a slowdown!
+Beware that our system is optimized for checking the selected sequences on top of a limited number 
+of epitopes (e.g., thousands of sequences over tens of epitopes)
 ```
