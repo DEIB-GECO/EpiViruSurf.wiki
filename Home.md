@@ -1,4 +1,4 @@
-[**EpiSurf**](http://gmql.eu/episurf/)is a Web application for selecting viral
+[**EpiSurf**](http://gmql.eu/episurf/) is a Web application for selecting viral
 populations of interest and then analyzing how their
 amino acid changes are distributed throughout epitopes.
 
