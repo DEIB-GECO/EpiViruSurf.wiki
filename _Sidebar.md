@@ -1,6 +1,7 @@
 * [Home](./)
 * [Database and sources](Database-and-sources)
 * [Sequence population search](Sequence-population-search)
+* [Interface introduction](Interface-introduction)
 * [Epitope search](Epitope-search)
     * [Mode 1: Custom epitopes](Custom-epitopes)
     * [Mode 2: IEDB Epitopes without variants count](Epitopes-without-count)
