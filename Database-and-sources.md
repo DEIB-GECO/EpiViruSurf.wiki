@@ -52,18 +52,24 @@ EpiSurf database is fuelled by the same automatic import pipeline that frequentl
 Specifically, we extract sequences and their metadata from COG-UK and GenBank, whereas we compute amino acid changes according to the following steps.
 
 For each virus species:
-1. manual selection of a reference sequence and a set of annotations;
+* manual selection of a reference sequence and a set of annotations;
+
 For each sequence:
-1.  computation of the optimal global alignment to the reference by means of the Needleman-Wunsch (NW) algorithm;
-1. identification of the sub-sequences corresponding to the reference annotations;
-1. translation of coding regions into their equivalent amino acid sequences;
-1. alignment of translated amino acid sequences to the corresponding reference amino acid sequences (also using NW);
-1. inference of amino acid changes. 
+* computation of the optimal global alignment to the reference by means of the Needleman-Wunsch (NW) algorithm;
+* identification of the sub-sequences corresponding to the reference annotations;
+* translation of coding regions into their equivalent amino acid sequences;
+* alignment of translated amino acid sequences to the corresponding reference amino acid sequences (also using NW);
+* inference of amino acid changes. 
 
 
 Currently, EpiSurf includes sequences from GenBank of SARS-CoV2 and also some SARS-CoV sequences; the pipeline is completed and virus species will be progressively added next. For what concerns SARS-CoV2, we also include sequences from COG-UK. GenBank and COG-UK data are made publicly available and can be freely downloaded and re-distributed. 
 
 Special arrangements are being discussed with GISAID, resulting in a GISAID-enabled version of EpiSurf, at http://gmql.eu/e_gisaidpisurf/. Due to constraints imposed by GISAID, the database exposed in this version lacks the original sequences and certain metadata; moreover, GISAID requires their dataset not to be merged with other datasets. Hence, the two versions of ViruSurf should be used separately, and a certain amount of integration effort must be carried out by the user.
 
+
 **Epitope data**
-We import it from IEDB
+
+We regularly download and process experimental epitope sequences and their metadata. The process is controlled by an automated pipeline that retrieves the DB exports of B cell, T cell, and MHC ligand in the form of CSV files from the [IEDB Database Export site]https://www.iedb.org/database_export_v3.php) at the section ''CSV Metric Export''. 
+After extraction, each file is parsed as regular tabular data, which allows for easy selection of the relevant characteristics. Indeed, the attributes available in our database are copied \textit{as is} from the origin, with the exception of attributes regarding assays, which are concatenated in a single epitope in EpiSurf and the response_frequency_pos, which is calculated as an aggregation over all the positive assays that derived the epitope.
+
+We download and process epitope sequences related to SARS-CoV-2 at a predefined interval of one week, while we process epitopes for all the other viral species available through ViruSurf every six months. Of course, the diversity in update rates reflects the importance of having up-to-date data for each virus in the current situation and is subject to change in the future.
