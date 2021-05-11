@@ -34,9 +34,9 @@ The web interface of EpiSurf is composed of 4 sections, numbered in the figure b
 1. the menu bar, for accessing services, documentation, and predefined example queries; 
 2. [the search interface over sequence metadata attributes](Sequence-population-search); 
 3. [the search interface over epitopes](Epitope-search), available in three modes:
-  *  [user-defined epitopes](Custom-epitopes)
-  *  [IEDB epitopes **without** the calculation of statistics on variants](Epitopes-without-count)
-  *  [IEDB epitopes **with** the calculation of statistics on variants](Epitopes-with-count)
+      *  [user-defined epitopes](Custom-epitopes)
+      *  [IEDB epitopes **without** the calculation of statistics on variants](Epitopes-without-count)
+      *  [IEDB epitopes **with** the calculation of statistics on variants](Epitopes-with-count)
 4. the results section, showing epitopes with their metadata, counters, and visualization options, which depend on the mode selected above
 
 <p align="center">
