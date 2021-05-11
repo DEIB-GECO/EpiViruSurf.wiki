@@ -1,11 +1,26 @@
+
+
+Welcome to the Wiki Page of EpiSurf!
+
+### What is EpiSurf?
 [**EpiSurf**](http://gmql.eu/episurf/) is a Web application for selecting viral
 populations of interest and then analyzing how their
 amino acid changes are distributed throughout epitopes.
 
-Welcome to the Wiki Page of our project!
+### What data uses EpiSurf?
+Viral sequences are searched within ViruSurf, which stores curated metadata and amino acid changes imported from the most widely used deposition sources for viral databases ([GenBank](https://www.ncbi.nlm.nih.gov/labs/virus/vssi/#/), [COG-UK](https://www.cogconsortium.uk/), and [GISAID](https://www.gisaid.org/)).
 
-### Which need are we addressing?
-The pandemic outbreak of the coronavirus disease COVID-19, caused by the virus species SARS-CoV2, has created unprecedented attention towards the genetic mechanisms of viruses. The sudden outbreak has also shown that the research community is generally unprepared to face pandemic crises in a number of aspects, including well-organized databases and search systems. We respond to such urgent need by means of a novel repository and search system collecting virus sequences and their properties, so as to facilitate current and future research studies.
+Epitopes are searched within the open-source [Immune Epitope Database (IEDB)](https://www.iedb.org/) or directly proposed by users by indicating their start and stop positions in the context of a given viral protein.
+
+### What does EpiSurf do exactly?
+Amino acid changes of selected populations are joined with  epitopes of interest; 
+a result table summarizes, for each epitope, statistics about the overlapping amino acid changes and about the sequences carrying such alterations. Results may also be inspected by the [VirusViz](http://gmql.eu/virusviz/) Web application; 
+epitope regions are highlighted within the given viral protein, and changes can be comparatively inspected. 
+For sequences mutated on the epitope, we also offer a complete view of the amino acid changes distribution, optionally grouped by location, collection date, or lineage.
+
+### What is EpiSurf ultimate target?
+Thanks to its functionalities, EpiSurf supports user-friendly testing of epitope conservancy within selected populations of interest, which can be of uttermost relevance for designing vaccines, drugs, or serological assays.
+See [Examples-of-use](Examples-of-use) page to see possible applications.
 
 ### What is our background?
 Thanks to our previous knowledge in human genomics (documented with our
@@ -26,35 +41,10 @@ vaccines, drugs, or serological assays.
 
 
 
-
-### How does the interface work?
-
-The web interface of EpiSurf is composed of 4 sections, numbered in the figure below.
-
-1. the menu bar, for accessing services, documentation, and predefined example queries; 
-2. [the search interface over sequence metadata attributes](Sequence-population-search); 
-3. [the search interface over epitopes](Epitope-search), available in three modes:
-      *  [user-defined epitopes](Custom-epitopes)
-      *  [IEDB epitopes **without** the calculation of statistics on variants](Epitopes-without-count)
-      *  [IEDB epitopes **with** the calculation of statistics on variants](Epitopes-with-count)
-4. the results section, showing epitopes with their metadata, counters, and visualization options, which depend on the mode selected above
-
-<p align="center">
-<img src="images/screen_example.png" width="550">
-</p>
-
-Users should select exactly 
-one host organism and 
-one virus (pre-selected options are "homo sapiens" and "SARS-CoV-2"), as this is the default configuration for matching sequences with epitopes.
-Interaction over (2) and (3) is carefully designed in the three modes, as the underlying system 
-builds complex queries that intersect the sequences resulting from (2) with the epitopes resulting from (3) by considering the amino acid changes exhibited by sequences within given epitope ranges.
+***
 
 
 
-
-### What is our novelty?
-By means of complex search queries over our database it is possible to help virus research, according to the requirements provided by several domain experts (see the 'Acknowledgements' page); this is not currently supported by existing systems, which typically offer very nice visual interfaces reporting results of data analysis but limited search capabilities. 
-See [Example queries](Example-queries) page to see both simple examples and more advanced examples inspired by recent research works.
 
 
 
