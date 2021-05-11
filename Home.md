@@ -83,20 +83,29 @@ Special arrangements are being discussed with GISAID, resulting in a GISAID-enab
 We import it from IEDB
 
 ### How does the interface work?
-The search server interface is composed by 4 sections, described in the following picture:
+
+The web interface of EpiSurf is composed of 4 sections, numbered in the figure below.
+
+1. the menu bar, for accessing services, documentation, and predefined example queries; 
+2. [the search interface over sequence metadata attributes](Sequence-population-search); 
+3. [the search interface over epitopes](Epitope-search), available in three modes:
+  *  [user-defined epitopes](Custom-epitopes)
+  *  [IEDB epitopes **without** the calculation of statistics on variants](Epitopes-without-count)
+  *  [IEDB epitopes **with** the calculation of statistics on variants](Epitopes-with-count)
+4. the results section, showing epitopes with their metadata, counters, and visualization options, which depend on the mode selected above
 
 <p align="center">
 <img src="images/screen_example.png" width="550">
 </p>
 
+Users should select exactly 
+one host organism and 
+one virus (pre-selected options are "homo sapiens" and "SARS-CoV-2"), as this is the default configuration for matching sequences with epitopes.
+Interaction over (2) and (3) is carefully designed in the three modes, as the underlying system 
+builds complex queries that intersect the sequences resulting from (2) with the epitopes resulting from (3) by considering the amino acid changes exhibited by sequences within given epitope ranges.
 
-The interface is composed of 4 sections: 
-1. [Top bar](Top-bar): a menu bar to access the different services, documentation and query utilities; 
-1. [Metadata search](Metadata-search): the search interface over the metadata attributes; 
-1. [Variant search](Variant-search): the search interface over annotations and nucleotide/amino acid variant information;
-1. [Results visualization](Results-visualization): a result visualization section, showing a flexible table with the resulting sequences, described by their metadata.
 
-Results produced by the search interface (2) are updated at each step to reflect the additional search conditions, and the counts are dynamically displayed to help users in assessing if query results match their intents. The interface enables an interplay between search performed within parts (2) and (3), thereby allowing to build complex queries given as the logical conjunction - of arbitrary length - of filters set in (2) and in (3). The menu bar includes a link to the GISAID-specific ViruSurf search engine. A Wiki-page supports the user by documenting the aspects of search queries; on the top right of the interface we provide various predefined queries.
+
 
 ### What is our novelty?
 By means of complex search queries over our database it is possible to help virus research, according to the requirements provided by several domain experts (see the 'Acknowledgements' page); this is not currently supported by existing systems, which typically offer very nice visual interfaces reporting results of data analysis but limited search capabilities. 
