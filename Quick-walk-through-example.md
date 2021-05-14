@@ -66,27 +66,48 @@ As you see, in the result table, we have many options to open VirusViz:
 * VirusViz All Epitopes
 
 as well as four new statistics columns:
-1. 
-1. 
-1. 
-1. 
-The two columns pointed with red arrows will be explained better in the following. 
+1. NUM MUT SEQ: the number of sequences in the selected population that exhibit at least one amino acid change within the epitope position range;
+1. TOT MUT: the number of total amino acid changes exhibited by the full population of sequences.
+1. MUT FREQ: the ratio of total variants (2) over the number of mutated sequences (1);
+1. MUT SEQ RATIO: the ratio of mutated sequences (1) over the total of the selected population (that you see in the footer).
+
+The content of the two columns pointed with red arrows is clickable and in the following we explain the effects of clicking on those buttons.
 
 <p align="center">
 <img src="images/quick7.jpg" width="700">
 </p>
+
+Consider first the NUM MUT SEQ column. When clicked, we show a list of those sequences (599 in the example).
+
 <p align="center">
-<img src="images/quick.jpg" width="700">
+<img src="images/quick8.jpg" width="700">
 </p>
+
+Instead, when you click on TOT MUT, you open the 'Epitope Mutation Statistics' functionality.
+Here we show a summary of the characteristics of the epitope on which the functionality has been activated. 
+You can choose up to two attributes according to which we will group the counts regarding each amino acid change present in the location of this epitope (in the example between 411 and 420 of Spike protein).
+We here choose to group by lineage and then by month of collection.
+
 <p align="center">
-<img src="images/quick.jpg" width="700">
+<img src="images/quick9.jpg" width="700">
 </p>
+
+As a result the following table is obtained. Note that you can conveniently click on TOTAL to sort by descending count of mutations.
+In this way, you immediately see that the K417T is the change that appears in most of the sequences in the selected set.
+In second position, the alternative change K417N and so on so forth. 
+By clicking on the K417T you can also sort 'by column', immediately extracting at the leftmost side of the table the lineage+month groups with most occurrences (in this case P.1 lineage in March and April 2021).
+
 <p align="center">
-<img src="images/quick.jpg" width="700">
+<img src="images/quick10.jpg" width="700">
 </p>
+
+Going back to the result table, we now explain the meaning of the colored circle marks in the MUT SEQ RATIO column.  
+
 <p align="center">
-<img src="images/quick.jpg" width="700">
+<img src="images/quick12.jpg" width="700">
 </p>
+
+
 <p align="center">
 <img src="images/quick.jpg" width="700">
 </p>
