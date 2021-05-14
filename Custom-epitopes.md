@@ -13,17 +13,21 @@ in this case, the statistics will be computed over the full sequence population 
 
 Optionally, the user may select an additional condition on one amino acid change, with the purpose of instructing the system to compute statistics over the fraction of the selected population that carries the amino acid change.
 The panel allows the selection of a specific protein, a range of coordinates, a type of variation (insertion, deletion, or substitution), an original amino acid residue, and the corresponding alternative residue.
-The filter selection may be approved (ADD), deleted for choosing alternative ones (CLEAR), or deleted for removing the entire amino acid-related condition (CLEAR & CLOSE).
+The filter selection may be:
+* approved (ADD), 
+* deleted for choosing alternative ones (CLEAR), or
+* deleted for removing the entire amino acid-related condition (CLEAR & CLOSE).
 
 The choice of amino acid filters is supported by a practical add-on
 triggered by the ''Analyze Substitutions'' button, which allows the inspection of the characteristics of a specific replacement from the original into alternative amino acid. Each involved (source or target) residue is characterized by a series of structural categorical properties (such as polarity, charge, and flexibility) and of numerical properties (e.g., molecular weight, hydrophobicity); the pair of residues involved in the change is associated to a measure of its impact (Grantham distance~\cite{grantham1974amino}); a threshold on impact maps a change into radical or conservative categories.
 
 After addition, the new epitope is inserted in a list of user-defined epitopes, which are presented by providing summary information, including its name, creation and refresh date, protein and position range, and virus/host taxon name, number of mutated sequences, and of variants. Current epitopes in the list can be downloaded as JSON files, thereby supporting the possibility of reloading specific files representing the status of saved interaction with EpiSurf; in this way, users may organize and manage the information collected about user-defined epitopes through many sessions of EpiSurf use.
 
-Out of the current epitope list, users may read more information on the epitope (MORE INFO), 
-refresh its counters (REFRESH) - this option is typically used after uploading an external JSON file as discussed above; reload all the values (originally used to create that epitope) into 
-the drop-down menus of the sequence and epitope search panels (RELOAD) - this option facilitates the creation of a new epitope with different coordinates or for testing its conservancy on a different underlying population; 
-and finally, delete the element from the list (DELETE).
+Out of the current epitope list, users may:
+* read more information on the epitope (MORE INFO);
+* refresh its counters (REFRESH) - this option is typically used after uploading an external JSON file as discussed above; 
+* reload all the values (originally used to create that epitope) into the drop-down menus of the sequence and epitope search panels (RELOAD) - this option facilitates the creation of a new epitope with different coordinates or for testing its conservancy on a different underlying population; 
+* delete the element from the list (DELETE).
 
 The result table stores all the relevant information on the defined epitopes connecting them with statistics on the  sequences mutated on each epitope's range. 
 The table can be downloaded for subsequent data analysis as a CSV  file.
