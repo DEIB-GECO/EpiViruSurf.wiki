@@ -37,10 +37,10 @@ the number of sequences available in the population where the epitope has been t
 1. NUM MUT SEQ: 
 the number of sequences in the selected population that have at least one amino acid change exactly matching with the epitope position range;
 1. TOT MUT: the number of total amino acid changes exhibited by the full population of sequences (note that any insertion counts for one).
-1. MUTATED FREQ: the ratio of total variants (2) over the number of mutated sequences (1);
+1. MUTATED FREQ: the ratio of total variants (3) over the number of mutated sequences (2);
 1. MUTATED SEQ RATIO:
-the ratio of mutated sequences (1) over the total of the selected population.
-When epitopes have been defined using also an amino acid condition, counters (1) and (2) are computed by considering the fraction of the population that exhibits the specific selected amino acid condition.
+the ratio of mutated sequences (2) over the total of the selected population (1).
+When epitopes have been defined using also an amino acid condition, counters (2) and (3) are computed by considering the fraction of the population that exhibits the specific selected amino acid condition.
 
 By clicking on the  NUM MUT SEQ number, the list of mutated sequences with their metadata is shown in a table. From here, EpiSurf users may invoke VirusViz that will be opened on a variant distribution that considers all the mutated sequences and highlights the chosen epitope.
 
