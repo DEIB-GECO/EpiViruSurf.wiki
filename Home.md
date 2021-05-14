@@ -1,13 +1,48 @@
+Welcome to the Wiki Page of EpiSurf!
+
+### What is EpiSurf?
 [**EpiSurf**](http://gmql.eu/episurf/) is a Web application for selecting viral
 populations of interest and then analyzing how their
 amino acid changes are distributed throughout epitopes.
 
-Welcome to the Wiki Page of our project!
+### What data does EpiSurf use?
+Viral sequences are searched within ViruSurf, which stores curated metadata and amino acid changes imported from the most widely used deposition sources for viral databases ([GenBank](https://www.ncbi.nlm.nih.gov/labs/virus/vssi/#/), [COG-UK](https://www.cogconsortium.uk/), and [GISAID](https://www.gisaid.org/)).
 
-### Which need are we addressing?
-The pandemic outbreak of the coronavirus disease COVID-19, caused by the virus species SARS-CoV2, has created unprecedented attention towards the genetic mechanisms of viruses. The sudden outbreak has also shown that the research community is generally unprepared to face pandemic crises in a number of aspects, including well-organized databases and search systems. We respond to such urgent need by means of a novel repository and search system collecting virus sequences and their properties, so as to facilitate current and future research studies.
+Epitopes are searched within the open-source [Immune Epitope Database (IEDB)](https://www.iedb.org/) or directly proposed by users by indicating their start and stop positions in the context of a given viral protein.
 
-### What is our background?
+### What does EpiSurf do exactly?
+Amino acid changes of selected populations are joined with  epitopes of interest; 
+a result table summarizes, for each epitope, statistics about the overlapping amino acid changes and about the sequences carrying such alterations. Results may also be inspected by the [VirusViz](http://gmql.eu/virusviz/) Web application; 
+epitope regions are highlighted within the given viral protein, and changes can be comparatively inspected. 
+For sequences mutated on the epitope, we also offer a complete view of the amino acid changes distribution, optionally grouped by location, collection date, or lineage.
+
+### What is EpiSurf ultimate target?
+Thanks to its functionalities, EpiSurf supports user-friendly testing of epitope conservancy within selected populations of interest, which can be of uttermost relevance for designing vaccines, drugs, or serological assays.
+See [Examples-of-use](Examples-of-use) page to see possible applications.
+***
+
+### How is this WIKI organized?
+
+If you need information on our database and data sources, start [here](Database-and-sources)
+
+If you need a rich introduction to the interface, start [here](Interface-introduction)
+
+--->
+**If you are impatient... and want a quick introduction with an example, start [here](Quick-walk-through-example)!**
+<---
+
+If you wish to see a simple walk-through example and three rich use cases, start [here](Examples-of-use)
+
+You should finally read our [Disclaimer](Disclaimer), [What we support](What-we-support), and the [External software](External-software) 
+
+***
+
+
+### Who are we and what is our background?
+We are a group of Bioinformatics researchers from Politecnico di Milano, led by Prof. Stefano Ceri.
+You can see our Data-driven Genomic Computing Project [here](http://bioinformatics.deib.polimi.it/geco/)
+The EpiSurf project has been led by Dr. Arif Canakoglu and built by the team as indicated [here](http://geco.deib.polimi.it/virusurf/repo_static/about_episurf.html). 
+
 Thanks to our previous knowledge in human genomics (documented with our
 [conceptual model focused on human genomics](https://doi.org/10.1007/978-3-319-69904-2_26), 
 [pipeline for genomic data integration](https://ieeexplore.ieee.org/document/9104916), 
@@ -25,82 +60,6 @@ which can be of uttermost relevance for designing
 vaccines, drugs, or serological assays.
 
 
-### What is the schema of our database?
-The database schema is partially
-inherited from [ViruSurf](https://doi.org/10.1093/nar/gkaa846). It contains a central table
-describing the SEQUENCE, featuring several characterizing
-attributes, and described by four perspectives, marked in the
-figure with different colors:
-1. The Biological perspective (including the VIRUS and
-HOSTSAMPLE tables) is concerned with the virus species
-characterization and the host organism, including the
-temporal/spatial information regarding the extraction of the
-biological sample.
-1. The Technological perspective (EXPERIMENTTYPE table)
-describes the sequencing method.
-1. The Organizational perspective (SEQUENCINGPROJECT
-table) describes the project producing each sequence.
-1. The Analytical perspective provides annotations for
-specific sub-sequences and characterizes the variants in
-the nucleotide sequence and in the amino acid sequence.
-It includes the ANNOTATION, AMINOACIDVARIANT,
-NUCLEOTIDEVARIANT and VARIANTIMPACT tables.
-
-All tables have a numerical sequential primary key (PK),
-named _table_id_; we indicate with foreign keys (FK)
-the relationships from a non-key attribute to a primary key
-the attribute of a different table. 
-With respect to the previous
-database version, we added:
-
-1. The HOSTSPECIES table, a connector between the
-HOSTSAMPLE and the EPITOPE tables, representing the
-identification of the animal species both involved in the
-extraction of biological material to be sequenced and in the
-epitope design.
-1. The EPITOPE table, describing the epitopes extracted
-from IEDB, connected both to HOSTSPECIES and to the
-VIRUS table (present in the original ViruSurf schema).
-1. The EPITOPEFRAGMENT table, which contains the
-segments (identified by the epi fragment id) of non
-linear epitopes (each of which is contained within one
-comprehensive epitope, identified by epitope id). 
-
-<p align="center">
-<img src="images/db.png" width="700">
-</p>
-
-
-### Which data do we provide? 
-
-**Sequence population data**
-
-Currently, EpiSurf includes sequences from GenBank of SARS-CoV2 and also some SARS-CoV sequences; the pipeline is completed and virus species will be progressively added next. For what concerns SARS-CoV2, we also include sequences from COG-UK. GenBank and COG-UK data are made publicly available and can be freely downloaded and re-distributed. 
-
-Special arrangements are being discussed with GISAID, resulting in a GISAID-enabled version of EpiSurf, at http://gmql.eu/e_gisaidpisurf/. Due to constraints imposed by GISAID, the database exposed in this version lacks the original sequences and certain metadata; moreover, GISAID requires their dataset not to be merged with other datasets. Hence, the two versions of ViruSurf should be used separately, and a certain amount of integration effort must be carried out by the user.
-
-**Epitope data**
-We import it from IEDB
-
-### How does the interface work?
-The search server interface is composed by 4 sections, described in the following picture:
-
-<p align="center">
-<img src="images/screen_example.png" width="550">
-</p>
-
-
-The interface is composed of 4 sections: 
-1. [Top bar](Top-bar): a menu bar to access the different services, documentation and query utilities; 
-1. [Metadata search](Metadata-search): the search interface over the metadata attributes; 
-1. [Variant search](Variant-search): the search interface over annotations and nucleotide/amino acid variant information;
-1. [Results visualization](Results-visualization): a result visualization section, showing a flexible table with the resulting sequences, described by their metadata.
-
-Results produced by the search interface (2) are updated at each step to reflect the additional search conditions, and the counts are dynamically displayed to help users in assessing if query results match their intents. The interface enables an interplay between search performed within parts (2) and (3), thereby allowing to build complex queries given as the logical conjunction - of arbitrary length - of filters set in (2) and in (3). The menu bar includes a link to the GISAID-specific ViruSurf search engine. A Wiki-page supports the user by documenting the aspects of search queries; on the top right of the interface we provide various predefined queries.
-
-### What is our novelty?
-By means of complex search queries over our database it is possible to help virus research, according to the requirements provided by several domain experts (see the 'Acknowledgements' page); this is not currently supported by existing systems, which typically offer very nice visual interfaces reporting results of data analysis but limited search capabilities. 
-See [Example queries](Example-queries) page to see both simple examples and more advanced examples inspired by recent research works.
 
 
 
