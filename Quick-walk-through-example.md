@@ -1,4 +1,4 @@
-This is a complete example of use of EpiSurf. It should be sufficient to learn using the system. Please let us know if you find anything unclear (write to anna.bernasconi@polimi.it).
+This is a complete example of use of EpiSurf. It should be sufficient to learn using the system. Please let us know if you find anything unclear (you can find our contacts [here](http://geco.deib.polimi.it/virusurf/repo_static/about_episurf.html)).
 
 You start by selecting a population of sequences of your interest.
 SARS-CoV-2 virus and Homo Sapiens host are pre-selected, as we supposed these are the ones of bigger interest for our users. If you need to change them, please click on the CLEAR YOUR QUERY BUTTON or place the cursor on the text field of the drop-down menu and delete its content.
