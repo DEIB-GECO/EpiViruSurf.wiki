@@ -24,9 +24,9 @@ From the [Allele Frequency Net Database web portal](http://www.allelefrequencies
 * C*07 (41.7%).
 
 In EPiSurf-GISAID, in the epitope search we add these conditions:
-```%pitope search condition: protein: ["N (nucleocapsid phosphoprotein)"], assay_type: ["T cell"], hla_restriction: ["HLA-A*02:01","HLA-C*07:01","HLA-C*07:02"]```
+```Epitope search condition: protein: ["N (nucleocapsid phosphoprotein)"], assay_type: ["T cell"], hla_restriction: ["HLA-A*02:01","HLA-C*07:01","HLA-C*07:02"]```
 
-Note that we find no occurrence of T cell assay epitopes restricted to HLA-DBR1*11. However, we do find 20 ones restricted to HLA-A*02 and 7 ones restricted to HLA-C*07 (with two different subtypes).
+Note that we find no occurrence of T cell assay epitopes restricted to HLA-DBR1\*11. However, we do find 20 ones restricted to HLA-A*02 and 7 ones restricted to HLA-C*07 (with two different subtypes).
 
 
 
