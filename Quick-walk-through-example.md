@@ -5,7 +5,7 @@ SARS-CoV-2 virus and Homo Sapiens host are pre-selected, as we supposed these ar
 Here we show that also country = 'usa' was added, and we are in the process of adding region = 'florida'. The dropdown fills according to your insertion in the text field, auto-completing it. The numbers you see on the side are the amount of sequences available with that value.
 
 <p align="center">
-<img src="images/quick1.jpg" width="700">
+<img src="images/quick1.jpg" width="1000">
 </p>
 
 After you click on metadata values, we update the number in the footer. Florida sequences are now 21706. And we still show the total of 1965 currently available from IEDB.
