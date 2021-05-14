@@ -14,6 +14,11 @@ After you click on metadata values, we update the number in the footer. Florida 
 <img src="images/quick2.jpg" width="700">
 </p>
 
+
+## Mode 2 (yes, we prefer to explain this before than Mode 1)
+
+
+
 Below, you can choose one of the three modes of use of EpiSurf. We will first explain how to use `Mode 2`.
 <p align="center">
 <img src="images/quick-mode2.jpg" width="700">
@@ -38,10 +43,12 @@ Here we show an example of how the result table will look like.
 <img src="images/quick4.jpg" width="700">
 </p>
 
+## Mode 3
+
 We then switch to `Mode 3`, for a more advanced use of the interface. All the selected filters are maintained in this mode. 
 This mode serves as a way to check how much the population of sequences selected in the first part is mutated in the areas of the epitopes selected in the second part.
 
-Note that, if we want to restrict the statistics to specific amino acid changes we can do so by clicking on ADD CONDITION ON AMINO ACIDS, as shown step-by-step by the figure (where we added the condition on the K417N substitution in the Spike.
+Note that, if we want to restrict the statistics to specific amino acid changes we can do so by clicking on ADD CONDITION ON AMINO ACIDS, as shown step-by-step by the figure (where we added the condition on the K417N substitution in the Spike).
 
 <p align="center">
 <img src="images/quick5b.jpg" width="700">
@@ -152,6 +159,30 @@ Note that on the left you should select:
 <p align="center">
 <img src="images/quick18.jpg" width="700">
 </p>
+
+
+## ... and finally Mode 1
+
+
 <p align="center">
-<img src="images/quick.jpg" width="700">
+<img src="images/quick19.jpg" width="700">
+</p>
+
+<p align="center">
+<img src="images/quick20.jpg" width="700">
+</p>
+<p align="center">
+<img src="images/quick21.jpg" width="700">
+</p>
+<p align="center">
+<img src="images/quick22.jpg" width="700">
+</p>
+<p align="center">
+<img src="images/quick23.jpg" width="700">
+</p>
+<p align="center">
+<img src="images/quick23b.jpg" width="700">
+</p>
+<p align="center">
+<img src="images/quick24.jpg" width="700">
 </p>
