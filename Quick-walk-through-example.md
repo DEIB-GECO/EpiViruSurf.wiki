@@ -163,26 +163,57 @@ Note that on the left you should select:
 
 ## ... and finally Mode 1
 
+Here we explain how to use `Mode 1`, also said 'Custom epitopes' mode, as it allows you to design your own epitope, by choosing a name, protein and position range (or multiple ranges in the case of discontinuous epitopes). 
+<p align="center">
+<img src="images/quick-mode1.jpg" width="700">
+</p>
+
+
+In the figure you see such example, where we added two segments [677,680] and [682,685] on the Spike protein. 
+When you are satisfied with the choice, you can press ADD EPITOPE.
 
 <p align="center">
 <img src="images/quick19.jpg" width="700">
 </p>
 
+
+If you instead which to compute statistics only over a fraction of the selected population (in our example, it is still SARS-CoV-2 sequences from human hosts in Florida, US), you should click on the red button 'ADD CONDITION ON AMINO ACIDS (OPTIONAL)', which will open the following grey panel. 
+As an example, here we selected amino acid changes on the 677 position of the Spike (but this does not need to be a position included in the epitope). 
+When you are satisfied with the choice you first 'ADD' the amino acid condition and then 'ADD EPITOPE'.
+ 
+
+
 <p align="center">
 <img src="images/quick20.jpg" width="700">
 </p>
+
+The system will warn you that the custom epitope functionality should be used with care, as checking for the conservancy of epitope ranges is a good indication for B cell epitopes, but may not be enough for T cell epitopes. For these, please check appropriate HLA restrictions.
+
 <p align="center">
 <img src="images/quick21.jpg" width="700">
 </p>
+
+Once you have input your epitopes, they will be registered in a user-define list. See two example epitopes below. Each epitope has its own info card. You can press MORE INFO to get quantitative information on the epitope conservancy.
+
 <p align="center">
 <img src="images/quick22.jpg" width="700">
 </p>
+
+Here we show how the information looks like for the first input epitope.
+
 <p align="center">
 <img src="images/quick23.jpg" width="700">
 </p>
+
+Remember that epitopes are always checked in the context of a popoulation of sequences that you selected at the beginning (for us, Florida, US). If you wish to change such population, you can click on RELOAD: this will reload into all the dropdowns the information that defined that epitope+poulation. 
+
 <p align="center">
 <img src="images/quick23b.jpg" width="700">
 </p>
+
+In this way you could replace the initial selection (for us, Florida) with, for example, other countries (we tried Texas) or collection dates, or other metadata attributes.
+As a result, you will obtain the following table, where each epitope is registered according to the specific population where the quantitative information is computed. My_epi2 and My_epi2_0 are the same, but tested in Florida and in Texas. It appears that the Florida sequences are more mutated than the Texas sequences in the context of this epitope (on nucleocapsid protein, range 200-210).
+
 <p align="center">
 <img src="images/quick24.jpg" width="700">
 </p>
