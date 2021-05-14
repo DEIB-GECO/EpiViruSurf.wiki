@@ -42,5 +42,5 @@ We also note that the most mutated epitope (ID 2802) has almost 4900 amino acid 
 
 
 <p align="center">
-<img src="images/fig4.png" width="800">
+<img src="images/fig4.jpg" width="800">
 </p>
