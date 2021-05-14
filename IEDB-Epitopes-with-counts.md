@@ -30,22 +30,21 @@ As in [Mode 2](IEDB-Epitopes-without-counts), the result table provides links to
 
 As in [Mode 1](Custom-epitopes), the result table provides in the last four entries a quantitative description of sequence changes over each epitope:  
 
-* NUM MUT SEQ: the number of sequences in the selected population that exhibit at least one amino acid change within the epitope position range;
-* TOT MUT: the number of total amino acid changes exhibited by the full population of sequences.
-* MUT FREQ: the ratio of total variants (2) over the number of mutated sequences (1);
-(iv) {\it MUT SEQ RATIO}: 
-the ratio of mutated sequences (i) over the total of the selected population.
+1. NUM MUT SEQ: the number of sequences in the selected population that exhibit at least one amino acid change within the epitope position range;
+2. TOT MUT: the number of total amino acid changes exhibited by the full population of sequences.
+3.  MUT FREQ: the ratio of total variants (2) over the number of mutated sequences (1);
+4. MUT SEQ RATIO: 
+the ratio of mutated sequences (1) over the total of the selected population (indicated in the footer).
 
 For this mode, we have designed a mechanism that ensures that users carefully select epitopes to be intersected with the population of interest. 
 Indeed, while for B cell epitopes no attention is needed w.r.t. alleles expressed in the population, much concern should be dedicated when T cell or MHC ligand epitopes are targeted. 
 In these cases, we recommend considering epitopes with a high response frequency, by setting a threshold -- whose value was suggested by experts to be at least 0.2 -- using the response frequency provided by IEDB. 
-We opted to use this threshold with the corrected formula proposed in~\cite{carrasco2015automatic}, being the threshold even more conservative in this case. 
-Besides this, users should consider the percentages of \textit{MUT SEQ RATIO} with care, ensuring that the HLA restriction is appropriate for the observed population (by checking suitable population alleles databases, e.g., the Allele Frequency Net Database~\cite{gonzalez2020allele}).
+We opted to use this threshold with the corrected formula proposed [Carrasco Pro et al., 2015](https://www.hindawi.com/journals/jir/2015/763461/), being the threshold even more conservative in this case. 
+
+Besides this, users should consider the percentages of MUT SEQ RATIO with care, ensuring that the HLA restriction is appropriate for the observed population (by checking suitable population alleles databases, e.g., the [Allele Frequency Net Database](http://www.allelefrequencies.net/)).
 Note that we have assigned a color code to support users in understanding how much they can rely on the observed statistics:
-\begin{itemize}[noitemsep,leftmargin=*]
-    \item \texttt{green} denotes epitopes that have been derived by B-cell assays and/or by T-cell/MHC ligand assays with a positive assay response frequency $\geq 0.2$;
-    \item \texttt{orange} denotes epitopes that have been derived by reliable assays (i.e., B-cell assays or T-cell/MHC ligand assays with response frequency $\geq 0.2$) but also by less reliable assays (i.e., T-cell/MHC ligand assays with response frequency $< 0.2$);
-    \item \texttt{red} denotes epitopes that have been derived by T-cell/MHC ligand assays with a positive assay response frequency  $< 0.2$.
-\end{itemize}
-\color{black}
-Similarly to Mode 1, the user may click on {\it NUM MUT SEQ} and {\it TOT MUT} numbers to activate further analysis features.
+* GREEN denotes epitopes that have been derived by B-cell assays and/or by T-cell/MHC ligand assays with a positive assay response frequency >= 0.2;
+* ORANGE denotes epitopes that have been derived by reliable assays (i.e., B-cell assays or T-cell/MHC ligand assays with response frequency >= 0.2) but also by less reliable assays (i.e., T-cell/MHC ligand assays with response frequency < 0.2);
+* RED denotes epitopes that have been derived by T-cell/MHC ligand assays with a positive assay response frequency  < 0.2.
+
+Similarly to [Mode 1](Custom-epitopes), the user may click on NUM MUT SEQ and TOT MUT numbers to activate further analysis features.
