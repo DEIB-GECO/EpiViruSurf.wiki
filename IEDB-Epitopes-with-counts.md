@@ -1,15 +1,38 @@
-This mode adds to Mode 2 the computation of statistics. It is the most sophisticated use of EpiSurf, and requires heavier computational load on the back-end (therefore, in addition to selecting a small pupulations, users are also suggested to select a small number of epitopes).
-%; the system guarantees fast execution with sequence populations in the order thousand viruses and with tens of epitopes.
-The specific feature introduced by this mode is the addition of an amino acid filter, which includes a variant position, type, original and alternative amino acid residue; its effect is to restrict the calculation of the four statistics only to sequences that exhibit matching amino acid changes. 
+`Mode 3` (and also [Mode 2](IEDB-Epitopes-without-counts)) takes advantage of the epitopes publicly deposited to IEDB. 
+
+The epitope search interface is exactly the same one as in [Mode 2](IEDB-Epitopes-without-counts) (if the user switches between modes, the choices are kept).
+The user can select epitopes by using seven different drop-down menus, representing metadata attributes of epitopes, extracted from IEDB: 
+* the protein, 
+* the type of experiment performed to predict the epitope, 
+* the presence of specific HLA restrictions, 
+* if it is linear or discontinuous, 
+* the allowed range of response frequency,
+* a range of coordinates (i.e., all epitopes overlapping with the coordinate range are selected), 
+* the specific epitope identifier within IEDB.
+
+The selection condition is determined as a conjunction of the filters selected in each drop-down menu; the protein and position range accept a single value as a filter, the other attributes accommodate multiple values (intended in disjunction).
+
+
+
+
+This mode adds to Mode 2 the computation of statistics. It is the most sophisticated use of EpiSurf, and requires a heavier computational load on the back-end (therefore, in addition to selecting small populations, users are also suggested to select a small number of epitopes).
+The specific feature introduced by this mode is the addition of an amino acid filter, which includes:
+* variant position, 
+* type, 
+* original, 
+* alternative amino acid residue.
+Its effect is to restrict the calculation of the four statistics only to sequences that exhibit matching amino acid changes. 
 Changes may be chosen only among positions that are allowed by the previously set position range filter.
-As in Mode 1, we provide the ``Analyze Substitutions'' functionality to aid users in evaluating the characteristics of amino acid replacements.
 
-As in Mode 2, the result table provides links to IEDB or to invoke VirusViz, and entries describing metadata from IEDB; in addition, as in Mode 1, the result table provides in the last four entries a quantitative description of sequence changes over each epitope:  
+As in [Mode 1](Custom-epitopes), we provide the ''Analyze Substitutions'' functionality to aid users in evaluating the characteristics of amino acid replacements.
 
-(i) {\it NUM MUT SEQ}: 
-the number of sequences in the selected population that exhibit at least one amino acid change within the epitope position range;
-(ii) {\it TOT MUT}: the number of total amino acid changes exhibited by the full population of sequences.
-(iii) {\it MUT FREQ}: the ratio of total variants (ii) over the number of mutated sequences (i);
+As in [Mode 2](IEDB-Epitopes-without-counts), the result table provides links to IEDB or to invoke VirusViz, and entries describing metadata from IEDB; 
+
+As in [Mode 1](Custom-epitopes), the result table provides in the last four entries a quantitative description of sequence changes over each epitope:  
+
+* NUM MUT SEQ: the number of sequences in the selected population that exhibit at least one amino acid change within the epitope position range;
+* TOT MUT: the number of total amino acid changes exhibited by the full population of sequences.
+* MUT FREQ: the ratio of total variants (2) over the number of mutated sequences (1);
 (iv) {\it MUT SEQ RATIO}: 
 the ratio of mutated sequences (i) over the total of the selected population.
 
