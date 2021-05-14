@@ -19,6 +19,19 @@ For sequences mutated on the epitope, we also offer a complete view of the amino
 ### What is EpiSurf ultimate target?
 Thanks to its functionalities, EpiSurf supports user-friendly testing of epitope conservancy within selected populations of interest, which can be of uttermost relevance for designing vaccines, drugs, or serological assays.
 See [Examples-of-use](Examples-of-use) page to see possible applications.
+***
+
+### How is this WIKI organized?
+
+If you need information on our database and data sources, start [here](Database-and-sources)
+
+If you need a rich introduction to the interface, start [here](Interface-introduction)
+
+**If you need a quick introduction with an example, start [here](Quick-walk-through-example)**
+
+If you wish to see a simple walk-through example and three rich use cases, start [here](Examples-of-use)
+
+You should finally read our [Disclaimer](Disclaimer), [What we support](What-we-support), and the [External software](External-software) 
 
 ***
 
