@@ -19,21 +19,21 @@ Suppose we are observing the Italian population of sequences from the Campania r
 From EpiSurf-GISAID we perform the following query ```Sequence population search condition: host_taxon_name: ["homo sapiens"], taxon_name: ["severe acute respiratory syndrome coronavirus 2"], region: ["campania"]```
 
 From the [Allele Frequency Net Database web portal](http://www.allelefrequencies.net/) we gather that the most present (above a 40% threshold) alleles in 'Italy South Campania Region' are:
-* DRB1*11 (49.6\%), 
-* A*02 (43.0%), 
-* C*07 (41.7%).
+* DRB1\*11 (49.6\%), 
+* A\*02 (43.0%), 
+* C\*07 (41.7%).
 
 In EPiSurf-GISAID, in the epitope search we add these conditions:
 ```Epitope search condition: protein: ["N (nucleocapsid phosphoprotein)"], assay_type: ["T cell"], hla_restriction: ["HLA-A*02:01","HLA-C*07:01","HLA-C*07:02"]```
 
-Note that we find no occurrence of T cell assay epitopes restricted to HLA-DBR1\*11. However, we do find 20 ones restricted to HLA-A*02 and 7 ones restricted to HLA-C*07 (with two different subtypes).
+Note that we find no occurrence of T cell assay epitopes restricted to HLA-DBR1\*11. However, we do find 20 ones restricted to HLA-A\*02 and 7 ones restricted to HLA-C\*07 (with two different subtypes).
 
 
 
 
 
 For observing the distribution of mutations over such epitopes we switch to [Mode 3](IEDB-Epitopes-with-counts), which preserves our previous selections.
-By applying the epitope search, we obtain the table shown in Figure~\ref{fig:ex2}, where we appreciate the total of 25 epitopes (note that two of these, IEDB 1309129 and 1309136 match multiple HLA restriction filter conditions). Out of these, 13 of them exhibit a green mark, as their response frequency (for positive assays) is above the 0.2 threshold, whereas the other 12 show a red mark, meaning that users should carefully consider the statistics, as they may not be meaningful in the selected population.
+By applying the epitope search, we obtain the table shown in the figure below, where we appreciate the total of 25 epitopes (note that two of these, IEDB 1309129 and 1309136 match multiple 'HLA restriction' filter conditions). Out of these, 13 of them exhibit a green mark, as their response frequency (for positive assays) is above the 0.2 threshold, whereas the other 12 show a red mark, meaning that users should carefully consider the statistics, as they may not be meaningful in the selected population.
 
 We also note that the most mutated epitope (ID 2802) has almost 4900 amino acid changes in the Campania population, most of which are of type L139F (also reported to modify protein flexibility and stability, see [Rahman et al., 2021]( https://doi.org/10.1002/jmv.26626)). The use of this epitope should certainly require more investigation.
 
