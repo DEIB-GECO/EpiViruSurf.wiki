@@ -29,7 +29,7 @@ In the MUT SEQ RATIO column, we observe that Minnesota (MN) and Michigan (MI) ha
 
 
 We then focus on N4P5 (reported by [Amrun et al.](https://doi.org/10.1016/j.ebiom.2020.102911) as the most stable epitope out of the four). 
-In our knowledge base (described in the Background section), we find three amino acid changes falling within the scope of this epitope (namely, A156S, L161F, P168S); it has been claimed that they may lower the protein stability and modify the protein flexibility (see [Rahman et al.]( https://doi.org/10.1002/jmv.26626).
+In our knowledge base (described in the Background section), we find three amino acid changes falling within the scope of this epitope (namely, A156S, L161F, P168S); it has been claimed that they may lower the protein stability and modify the protein flexibility (see [Rahman et al., 2021]( https://doi.org/10.1002/jmv.26626).
 Due to these changes, there is the possibility that the specificity and sensitivity of serological tests for COVID-19 diagnosis may be impacted (leading to false negatives). 
 In the figure:
 * In the first red box, we show how we insert the custom epitope condition
