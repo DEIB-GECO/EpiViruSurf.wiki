@@ -16,7 +16,7 @@ From our system, we choose the full sequence population of Texas (about 12k sequ
 ```Sequence population search condition: taxon_name: ["severe acute respiratory syndrome coronavirus 2"], host_taxon_name: ["homo sapiens"], region: ["texas"]```.
 
 Then -- using [Mode 3](IEDB-Epitopes-with-counts) -- we select epitopes located on the Spike protein that overlap the 677 position (obtaining 24 results, with the query:
-```Epitope search condition: protein: ["Spike (surface glycoprotein)"], position_range_start: ["677"], position_range_stop: ["677"]````
+```Epitope search condition: protein: ["Spike (surface glycoprotein)"], position_range_start: ["677"], position_range_stop: ["677"]```
 
 Finally, we add the condition on the presence on the substitution at 677 into P residue, with the query:
 ```Amino Acid Variant alternative_amino_acid: ["P"], variant_pos_range_start: ["677"], variant_pos_range_stop: ["677"]```
