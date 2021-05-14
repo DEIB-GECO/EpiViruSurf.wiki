@@ -16,7 +16,7 @@ We then recommend selecting a high response frequency for positive assays (at le
 Alternatively, one could select specific alleles from the 'hla restriction' menu and test epitopes only on a population of sequences from hosts that exhibits such alleles (in a statistically significant way).
 
 Suppose we are observing the Italian population of sequences from the Campania region (to date, most Italian sequences were sequenced here and GISAID depositions are ~15k, as of May 9th, 2021).
-From EpiSurf-GISAID we perform the following query ```Sequence population search condition: host_taxon_name: ["homo sapiens"], taxon_name: ["severe acute respiratory syndrome coronavirus 2"], region: ["campania"]````
+From EpiSurf-GISAID we perform the following query ```Sequence population search condition: host_taxon_name: ["homo sapiens"], taxon_name: ["severe acute respiratory syndrome coronavirus 2"], region: ["campania"]```
 
 From the [Allele Frequency Net Database web portal](http://www.allelefrequencies.net/) we gather that the most present (above a 40% threshold) alleles in 'Italy South Campania Region' are:
 * DRB1*11 (49.6\%), 
