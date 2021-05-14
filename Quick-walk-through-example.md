@@ -65,7 +65,12 @@ As you see, in the result table, we have many options to open VirusViz:
 * VirusViz All population
 * VirusViz All Epitopes
 
-as well as four new statistics columns.
+as well as four new statistics columns:
+1. 
+1. 
+1. 
+1. 
+The two columns pointed with red arrows will be explained better in the following. 
 
 <p align="center">
 <img src="images/quick7.jpg" width="700">
