@@ -27,7 +27,9 @@ If you need information on our database and data sources, start [here](Database-
 
 If you need a rich introduction to the interface, start [here](Interface-introduction)
 
-**If you need a quick introduction with an example, start [here](Quick-walk-through-example)**
+--->
+**If you are impatient... and want a quick introduction with an example, start [here](Quick-walk-through-example)!**
+<---
 
 If you wish to see a simple walk-through example and three rich use cases, start [here](Examples-of-use)
 
