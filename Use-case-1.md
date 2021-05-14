@@ -6,7 +6,9 @@ By using EpiSurf [Mode 1](./Custom-epitopes), it is possible to replicate such e
 These may be checked, for instance, against the EpiSurf sequence population from the USA, of about 205k sequence as of May 9th, 2021.
 
 
-FIGURE HERE
+<p align="center">
+<img src="images/fig3.png" width="800">
+</p>
 
 
 In this figure, we show a particular snapshot of the analysis session where the user has already inserted all four epitopes. 
