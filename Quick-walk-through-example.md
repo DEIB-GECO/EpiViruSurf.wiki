@@ -16,7 +16,7 @@ After you click on metadata values, we update the number in the footer. Florida 
 
 Below, you can choose one of the three modes of use of EpiSurf. We will first explain how to use `Mode 2`.
 <p align="center">
-<img src="images/quick-modes.jpg" width="700">
+<img src="images/quick-mode2.jpg" width="700">
 </p>
 
 Here you have an interface to metadata attributes describing IEDB epitopes (this is very similar to the one on the [https://www.iedb.org/](https://www.iedb.org/) but we have added the condition on the position range, where you insert a minimum and a maximum expressed using the coordinates of the protein, e.g., on the SARS-CoV-2 Spike you will be able to use 1-1273 (or 1228, as in the figure, because other filters have already been used and the system automatically computes which coordinates remain available).
@@ -27,12 +27,48 @@ We update immediately the count on the footer. Here you see that the current sel
 <img src="images/quick3.jpg" width="700">
 </p>
 
+Here we show an example of how the result table will look like.
+* In red rectangles: functionalities to modify the columns of the table and download it as a csv file
+* In orange rectangle: links to pages and references (publications) on IEDB
+* In green rectangles: links to open the selected dataset in our VirusViz application (we will explain how this work later, but if you are interested you can read the full documentation [here](https://github.com/DEIB-GECO/VirusViz/wiki) and try VirusViz directly [here](http://gmql.eu/virusviz/)
+* In blue rectangle: all the metadata regarding each epitope (from IEDB)
+
 
 <p align="center">
-<img src="images/quick.4jpg" width="700">
+<img src="images/quick4.jpg" width="700">
 </p>
+
+We then switch to `Mode 3`, for a more advanced use of the interface. All the selected filters are maintained in this mode. 
+This mode serves as a way to check how much the population of sequences selected in the first part is mutated in the areas of the epitopes selected in the second part.
+
+Note that, if we want to restrict the statistics to specific amino acid changes we can do so by clicking on ADD CONDITION ON AMINO ACIDS, as shown step-by-step by the figure (where we added the condition on the K417N substitution in the Spike.
+
 <p align="center">
-<img src="images/quick.jpg" width="700">
+<img src="images/quick5b.jpg" width="700">
+</p>
+
+However, as this is a sophisticated use of the search, in this example we proceed by omitting this condition, so after the epitope attributes selection, we just press APPLY EPITOPE SEARCH, thereby triggering the computations of the result table with the statistics.
+
+<p align="center">
+<img src="images/quick5.jpg" width="700">
+</p>
+
+The system warns you that, for performance reasons, this mode should be only used when a population of thousands of sequences is checked against tens of epitopes. In this example we are following this guideline.
+
+<p align="center">
+<img src="images/quick6.jpg" width="700">
+</p>
+
+
+As you see, in the result table, we have many options to open VirusViz:
+* VirusViz Mutated Sequences
+* VirusViz All population
+* VirusViz All Epitopes
+
+as well as four new statistics columns.
+
+<p align="center">
+<img src="images/quick7.jpg" width="700">
 </p>
 <p align="center">
 <img src="images/quick.jpg" width="700">
