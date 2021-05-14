@@ -101,30 +101,56 @@ By clicking on the K417T you can also sort 'by column', immediately extracting a
 <img src="images/quick10.jpg" width="700">
 </p>
 
-Going back to the result table, we now explain the meaning of the colored circle marks in the MUT SEQ RATIO column.  
+Going back to the result table, we now explain the meaning of the colored circle marks in the MUT SEQ RATIO column. 
+When epitopes are of T cell or MHC ligand type, we recommend considering the statistics only when the response frequency is above 0.2 (green mark) or, alternatively (when marks are red/orange), ensure that the used HLA restriction is appropriate for the observed population.
 
 <p align="center">
 <img src="images/quick12.jpg" width="700">
 </p>
 
+Finally, from this view it is also possible to open results in VirusViz. Several buttons allow this interaction. For brevity, here, we only show what happens when you use the 'VirusViz All Epitopes' button at the top of the table. Please click on the (AA mutations only) option as the other one (including nucleotides) is not relevant for Epitopes research.
+
 
 <p align="center">
-<img src="images/quick.jpg" width="700">
+<img src="images/quick13.jpg" width="700">
 </p>
+
+VirusViz opens the selected sequence (in this case, all the ones from Florida), as a new project, optionally removing sequences that are too short (here 143). 
+If you are interested you can read the full documentation [here](https://github.com/DEIB-GECO/VirusViz/wiki) and try VirusViz directly [here](http://gmql.eu/virusviz/), otherwise you can continue here.
+
 <p align="center">
-<img src="images/quick.jpg" width="700">
+<img src="images/quick14.jpg" width="700">
 </p>
+
+After clicking on 'Confirm', by default VirusViz opens on its distribution page. On the left, in the 'Highlight region' dropdown you can choose one of the epitopes that were chosen in EpiSurf previously.
+We visualize a bar plot where the x-axis represents the amino acid positions of a protein, bars' heights represent the number of sequences in the selected populations that feature a change in the bar's position, and epitope position ranges are represented as blue vertical regions.
+
+
 <p align="center">
-<img src="images/quick.jpg" width="700">
+<img src="images/quick15.jpg" width="700">
 </p>
+
+If you wish to remove particular epitopes or to check their information in a more convenient way, you can do so in the 'Regions' tab (epitopes' names are clickable and they open IEDB information).
+
 <p align="center">
-<img src="images/quick.jpg" width="700">
+<img src="images/quick16.jpg" width="700">
 </p>
+
+Sophisticated use of VirusViz can be initiated in the 'Groups' tab. By using metadata filters (as shown in the figure) you can build groups of sequences that were collected in particular months.
+
 <p align="center">
-<img src="images/quick.jpg" width="700">
+<img src="images/quick17.jpg" width="700">
 </p>
+
+Then, you may switch to the 'Compare' tab, and build a comparative view of the distributions of sequences (for example, divided by collection month as in the figure).
+Note that on the left you should select:
+* Compare groups
+* Select groups (the ones you have created before)
+* Highlight region: one epitope at a time
+* Other optional visualization features to adjust the height of plots (according to your taste/goal)
+
 <p align="center">
-<img src="images/quick.jpg" width="700">
+<img src="images/quick18.jpg" width="700">
 </p>
 <p align="center">
 <img src="images/quick.jpg" width="700">
