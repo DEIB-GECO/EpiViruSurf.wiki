@@ -1,5 +1,7 @@
 * [Home](./)
 * [Database and sources](Database-and-sources)
+    * [EpiSurf schema](Episurf-schema)
+    * [EpiSurf-GISAID schema](Episurf-gisaid-schema)
 * [Interface introduction](Interface-introduction)
     * [Sequence population search](Sequence-population-search)
     * [Epitope search](Epitope-search)
