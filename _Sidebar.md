@@ -13,6 +13,7 @@
     * [Use case 1](Use-case-1)
     * [Use case 2](Use-case-2)
     * [Use case 3](Use-case-3)
+    * [Use case 4 and other viruses](Use-case-4-and-other-viruses)
 * [Disclaimer](Disclaimer)
 * [What we support](What-we-support)
 * [External software](External-software)
