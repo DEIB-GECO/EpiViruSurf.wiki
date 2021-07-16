@@ -88,7 +88,7 @@ For each sequence:
 
 Currently, EpiSurf includes sequences from GenBank of SARS-CoV2 and also some SARS-CoV sequences; the pipeline is completed and virus species will be progressively added next. For what concerns SARS-CoV2, we also include sequences from COG-UK. GenBank and COG-UK data are made publicly available and can be freely downloaded and re-distributed. 
 
-Special arrangements are being discussed with GISAID, resulting in a GISAID-enabled version of EpiSurf, at [http://gmql.eu/episurf_gisaid/](http://gmql.eu/episurf_gisaid/). Due to constraints imposed by GISAID, the database exposed in this version lacks the original sequences and certain metadata; moreover, GISAID requires their dataset not to be merged with other datasets. Hence, the two versions of ViruSurf should be used separately, and a certain amount of integration effort must be carried out by the user.
+Special arrangements have been discussed with GISAID, resulting in a GISAID-enabled version of EpiSurf, at [http://gmql.eu/episurf_gisaid/](http://gmql.eu/episurf_gisaid/). Due to constraints imposed by GISAID, the database exposed in this version lacks the original sequences and certain metadata; moreover, GISAID requires their dataset not to be merged with other datasets. Hence, the two versions of ViruSurf should be used separately, and a certain amount of integration effort must be carried out by the user.
 
 
 **Epitope data**
