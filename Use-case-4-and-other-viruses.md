@@ -47,15 +47,24 @@ By retrieving the coordinates of the target epitopes -- shown in the following t
 
 We used EpiSurf to customize MERS-CoV epitopes by using the following query to define the target population: 
 
-```Sequence population search condition: host_taxon_name: ["homo sapiens"], taxon_name: ["middle east respiratory syndrome-related coronavirus"]````
+```Sequence population search condition: host_taxon_name: ["homo sapiens"], taxon_name: ["middle east respiratory syndrome-related coronavirus"]```
 leading to select a total of 732 sequences. 
 
 Then, in the "New custom epitopes" panel we define:
 * the first MERS epitope by using the following query: ```Epitope search condition: protein: "membrane protein", epitope_name: "1. MERS-CoV_0", position_range: [180,188]``` 
-* the second MERS epitope by using: ```Epitope search condition: epitope_name: "2. MERS-CoV_0", protein: "membrane protein", position_range: [[200,211]]````
+* the second MERS epitope by using: ```Epitope search condition: epitope_name: "2. MERS-CoV_0", protein: "membrane protein", position_range: [200,211]```
 
-On the other hand, we decide to use EpiSurf GISAID to customize SARS-CoV-2 epitopes since EpiSurf GISAID contains a higher number of SARS-CoV-2 viral sequences. This is the query that we made to select the population: Sequence population search condition: host_taxon_name: ["homo sapiens"], country: ["saudi arabia"] and now we have 957 sequences. Then, in the “New custom epitopes” we define the first SARS-CoV-2 epitope by using this query: Epitope search condition: protein: "m (membrane glycoprotein)", epitope_name: "1.SARS-CoV2_SA_0", position_range: [[183,189] and we define the second SARS-CoV-2 epitope by using this query: Epitope search condition: epitope_name: "2. SARS-CoV2_SA_0", protein: "m (membrane glycoprotein)", position_range: [[200,217]].
-The next figure shows the statistics for the epitopes. The results revealed that these epitopes have zero to very low MUT SEQ RATIO which indicates that these epitopes are conserved across this target population which might leads the researchers to do further investigations about the performance of these epitopes.
+For SARS-CoV-2 sequences, we use [EpiSurf-GISAID](HTTP://gmql.eu/episurf_gisaid/), as a higher number of sequences are available for Saudi Arabia
+We first perform a query to select sequences:
+
+```Sequence population search condition: host_taxon_name: ["homo sapiens"], country: ["saudi arabia"]```, resulting into 957 sequences. 
+
+Then, in the "New custom epitopes" panel we define:
+* the first SARS-CoV-2 epitope by using the query: 
+```Epitope search condition: protein: "m (membrane glycoprotein)", epitope_name: "1.SARS-CoV2_SA_0", position_range: [183,189]```
+* the second SARS-CoV-2 epitope by using the query: ```Epitope search condition: epitope_name: "2. SARS-CoV2_SA_0", protein: "m (membrane glycoprotein)", position_range: [200,217]```
+
+The next figure shows the statistics for the epitopes. The results reveal that these epitopes have zero or just one MUT SEQ RATIO, indicating that they are well-conserved across this target population. Further investigation may be needed to ascertain their performances.
 
 <p align="center">
 <img src="images/ex5_created_epitopes.jpg" width="800">
