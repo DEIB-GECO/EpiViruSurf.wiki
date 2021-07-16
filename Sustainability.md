@@ -1,9 +1,5 @@
 The objective of EpiSurf is to offer a concrete public endpoint for research on the interplay of epitopes with current viral sequences; its sustainability depends on the timely provision of both sequences and epitope inputs, as well as on the interplay with the [ViruSurf database](https://doi.org/10.1093/nar/gkaa846) and [VirusViz visualization application](https://doi.org/10.1093/nar/gkab478).
 
-<!--As we perform data curation on information provided from the three sources, we are committed to support at least monthly updates on ViruSurf databases; with the current COVID-19 emergency and interest on SARS-CoV-2 variants, we target weekly updates.-->
-
-TOTAL
-
 SARS-CoV-2 sequence data are tentatively updated on EpiSurf and EpiSurf-GISAID every week.  
 The pipeline for downloading sequences has been in place since the start of our commitment with ViruSurf (submitted Jul-2020, published Oct-2020) and we expect to maintain both ViruSurf and EpiSurf for 5 years minimum. 
 Below is the detail of our recent updates of GenBank/COG-UK and GISAID sequences.
