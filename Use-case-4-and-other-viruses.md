@@ -1,7 +1,10 @@
 The focus of EpiSurf is on SARS-CoV-2, however, variation over epitopes of other viral species may be analyzed. 
-In this page, we would like to provide a view on the possibility of using EpiSurf on different viruses rather than SARS-CoV-2.
+On this page, we provide two examples demonstrating such possibility.
 
-### Example on Dengue virus 1 (Example 4 in manuscript)
+
+***
+
+## Example on Dengue virus 1 (Example 4 in manuscript)
 
 Dengue virus has four distinct serotypes (DENV1-4) that can lead to a wide spectrum of symptoms, including some that are mild (even unnoticeable) but also some that may require medical intervention and hospitalization [https://www.who.int/health-topics/dengue-and-severe-dengue](https://www.who.int/health-topics/dengue-and-severe-dengue). 
 DENV-1 is generally considered the most severe serotype of the Dengue virus.
@@ -15,13 +18,13 @@ We also select only complete sequences to ensure the accuracy of the variation c
 Our query on the system is:
 ```Sequence population search condition: host_taxon_name: ["homo sapiens"], taxon_name: ["dengue virus 1"], collection_date: {"min_val":null,"max_val":"2017-10-02","is_null":false}, is_complete: [true] ```, retrieving a total of 1,665 sequences.
 
-By using Mode 1 of EpiSurf (Custom Epitopes), we then build the target epitope on the E protein with the range 346-360, with query:
+By using Mode 1 of EpiSurf (Custom Epitopes), we then build the target epitope on the E protein with the range 346-360, with the query:
 ```Epitope search condition: protein: "envelope protein e", epitope_name: " DV-1_after_oct_2017", position_range: [346,360]```
 
 As a result, we obtain that 64 of the sequences exhibit at least one mutation (_MUT FREQ_ of 1.06), representing the 3.84% of the total set (_MUT SEQ RATIO_). See figure below.
 
 <p align="center">
-<img src="images/ex4_epitope.jpg" width="1000">
+<img src="images/ex4_epitope.png" width="1000">
 </p>
 
 
@@ -45,11 +48,12 @@ and could thus be further investigated.
 
 
 
+***
 
-### Comparing SARS-CoV-2 and MERS-CoV data
 
-Cross-reactive epitopes (CREs) are epitope regions on the antigen surface 
-that are shared/similar among viruses; they can be bound or neutralized by the same antibodies. 
+## Comparing SARS-CoV-2 and MERS-CoV data
+
+Cross-reactive epitopes (CREs) are epitope regions on the antigen surface that are shared/similar among viruses; they can be bound or neutralized by the same antibodies. 
 The comparison of potential cross-reactive epitopes may provide an opportunity for the development of new vaccines and could protect against future zoonotic coronaviruses.
 [Alharbi et. al., 2021](https://doi.org/10.1016/j.jksus.2020.101335) present a comparison of the M protein of SARS-CoV-2 with its counterpart Middle East respiratory syndrome coronavirus (MERS-CoV), which is another species of betacoronaviruses.
 A total of four B-cell epitopes were predicted by Alharbi et. al. using [BepiPred](http://www.cbs.dtu.dk/services/BepiPred/) method in IEDB;
