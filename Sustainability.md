@@ -14,3 +14,23 @@ Sequence data and IEDB epitopes are tentatively updated on EpiSurf and EpiSurf-G
 
 Sequence data are currently updated on EpiSurf and EpiSurf-GISAID weekly; SARS-CoV-2 epitopes from IEDB are updated  with the same frequency. 
 We also periodically consider other species (SARS-CoV, MERS, Dengue, and Ebola).
+
+
+| Update date | ViruSurf available seq. | ViruSurf-GISAID available seq. |
+| --- | --- | --- |
+| 2021-03-15 | 432,767 | 764,761 |
+| 2021-04-02 | 484,876 | 864,129 |
+| 2021-04-12 | 517,303 | 1,029,971 |
+| 2021-04-19 | 536,798 | 1,107,140 |
+| 2021-04-26 | 579,185 | 1,221,746 |
+| 2021-05-03 | 609,952 | 1,333,679 |
+| 2021-05-10 | 721,030 | 1,451,375 |
+| 2021-05-17 | 818,317 | 1,558,056 |
+| 2021-05-24 | 885,516 | 1,589,888 |
+| 2021-06-01 | 948,559 | 1,766,159 |
+| 2021-06-07 | 987,743 | 1,854,602 |
+| 2021-06-16 | 1,056,103 | 1,937,530 |
+| 2021-06-21 | 1,091,677 | 2,012,563 |
+| 2021-06-28 | 1,170,879 | 2,096,480 |
+| 2021-07-07 | 1,219,757 | 2,201,242 |
+| 2021-07-13 | 1,226,808 | 2,302,549 |
