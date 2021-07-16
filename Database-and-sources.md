@@ -1,6 +1,12 @@
 ### What is the schema of our database?
+
+The full documentation of our database schemas (produced with [SchemaSpy](http://schemaspy.org/)) is available:
+* for EpiSurf, at [http://geco.deib.polimi.it/episurf_schema/](http://geco.deib.polimi.it/episurf_schema/)
+* for EpiSurf-GISAID, at [http://geco.deib.polimi.it/episurf_gisaid_schema/](http://geco.deib.polimi.it/episurf_gisaid_schema/) 
+
 The database schema is partially
-inherited from [ViruSurf](https://doi.org/10.1093/nar/gkaa846). It contains a central table
+inherited from [ViruSurf](https://doi.org/10.1093/nar/gkaa846). 
+It contains a central table
 describing the SEQUENCE, featuring several characterizing
 attributes, and described by four perspectives, marked in the
 figure with different colors:
@@ -34,6 +40,20 @@ epitope design.
 1. The EPITOPE table, describing the epitopes extracted
 from IEDB, connected both to HOSTSPECIES and to the
 VIRUS table (present in the original ViruSurf schema).
+Attributes _iedb-epitope-id_ and _epitope\_iri_  identify the single epitope within the IEDB system and allow to resort to their information, whereas _external_link_ references the publication where the epitope was first reported (and manually collected by IEDB curation team).
+Attributes _virus_id_ and _host_id_ allow to link to the metadata tables that characterize the single epitope for a single host organism and virus, while _protein_name_ indirectly references _product_s of the ANNOTATION table, on which the epitope is located.
+We describe the epitope sequence and its connection to the reference sequence of the virus:
+the _epitope_sequence_ is the amino acid sequence of the epitope, starting at position _epi_annotation_start_ and finishing at position
+_epi_annotation_stop_ of the reference sequence of a given protein, referred as _protein_name_;
+the _is_linear_ attribute defines continuous (true) or discontinuous (false) epitopes, composed of amino acid residues that may be located on different protein regions -- brought together by protein folding.
+Finally, we report information on the experiments performed to retrieve the epitope. 
+Each epitope record in EpiSurf may correspond to multiple records from IEDB (each assigned to one single experiment, i.e., assay). Therefore the following four fields can take multiple values:
+  *  _assay_ indicates the target of the experiment (allowing values ['T cell', 'B cell', 'MHC ligand']);
+  * _assay-type_ indicates the outcome -- considering possibly multiple experiments (we have `positive', `negative', and `both', when positive and negative outcomes were included);
+    \item \textit{hla\_restriction} (also referred to as `mhc class')  indicates the list of the class (e.g., `HLA Class I'), or lists of alleles (e.g., `HLA-B*35:01, HLA-B*15:01') to which the epitope is restricted---this is relevant only for T-cell and MHC Ligand assays; 
+    \item \textit{mhc\_class} indicates the general classes of alleles provided in the previous field (possible values are `I', `II', or `I,II' if both class I and II alleles are considered).
+
+
 1. The EPITOPEFRAGMENT table, which contains the
 segments (identified by the epi fragment id) of non
 linear epitopes (each of which is contained within one
