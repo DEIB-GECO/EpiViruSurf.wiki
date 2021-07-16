@@ -21,10 +21,18 @@ is the most present in the dataset
 (29 sequences)
 and could thus be further investigated.
 
+<p align="center">
+<img src="images/ex4_epitope.jpg" width="800">
+</p>
+
+<p align="center">
+<img src="images/ex4_analysis.jpg" width="800">
+</p>
+
 ### Comparing SARS-CoV-2 and MERS-CoV data
 
 Cross-reactive epitopes (CREs) are epitope regions on the antigen surface 
-that are shared/similar among viruses that can be bound or neutralized by the same antibodies. 
+that are shared/similar among viruses; they can be bound or neutralized by the same antibodies. 
 The comparison of potential cross-reactive epitopes may provide an opportunity for the development of new vaccines and could protect against future zoonotic coronaviruses.
 [Alharbi et. al., 2021](https://doi.org/10.1016/j.jksus.2020.101335) present a comparison of the M protein of SARS-CoV-2 with its counterpart Middle East respiratory syndrome coronavirus (MERS-CoV), which is another species of betacoronaviruses.
 A total of four B-cell epitopes were predicted by Alharbi et. al. using [BepiPred](http://www.cbs.dtu.dk/services/BepiPred/) method in IEDB;
