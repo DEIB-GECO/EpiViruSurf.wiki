@@ -14,7 +14,7 @@
     * [Example 2](Use-case-2)
     * [Example 3](Use-case-3)
     * [Other viruses](Use-case-4-and-other-viruses)
-* [EpiSurf sustainability](Sustainability)
+* [EpiSurf's sustainability](Sustainability)
 * [Disclaimer](Disclaimer)
 * [What we support](What-we-support)
 * [External software](External-software)
