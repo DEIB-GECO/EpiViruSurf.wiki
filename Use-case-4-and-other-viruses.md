@@ -33,7 +33,7 @@ By using the ''Epitope mutation statistics'' panel,
 we can review the mutated sequences. We order the mutations according to their counts by clicking twice on "TOTAL". The following figure shows the mutations found in the mutated sequences, ordered by their frequencies.
 
 <p align="center">
-<img src="images/ex4_analysis2.jpg" width="1000">
+<img src="images/ex4_analysis.jpg" width="1000">
 </p>
 
 Chen et al. perform multiple sequence alignment of residues corresponding to the proposed epitope, thereby showing that it contains three conserved residues, namely G349, R350, P356.
