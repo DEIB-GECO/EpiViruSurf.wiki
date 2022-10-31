@@ -9,7 +9,7 @@ however, in a considerable number of cases (predominantly in Texas) the change t
 According to [Hodcroft et al., 2021](https://www.medrxiv.org/content/10.1101/2021.02.12.21251658v3), this change should be monitored as 677 is nearby to -- though outside of -- the furin binding pocket (polybasic site), important for S1/S2 cleavage; therefore hypothetically the presence of Proline in this precise spot could influence cleavage of S1/S2.
 As this change is radical, with potentially interesting effects, and 
 geographically quite delimited,
-it serves as a good candidate to be monitored within EpiSurf. 
+it serves as a good candidate to be monitored within EpiViruSurf. 
 
 
 From our system, we choose the full sequence population of Texas (about 12k sequences, as of May 9th, 2021)}, with the query:
