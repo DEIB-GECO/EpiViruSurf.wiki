@@ -1,8 +1,8 @@
 ### What is the schema of our database?
 
 The full documentation of our database schemas (produced with [SchemaSpy](http://schemaspy.org/)) is available:
-* for EpiSurf, at [http://geco.deib.polimi.it/episurf_schema/](http://geco.deib.polimi.it/episurf_schema/)
-* for EpiSurf-GISAID, at [http://geco.deib.polimi.it/episurf_gisaid_schema/](http://geco.deib.polimi.it/episurf_gisaid_schema/) 
+* for EpiViruSurf, at [http://geco.deib.polimi.it/episurf_schema/](http://geco.deib.polimi.it/episurf_schema/)
+* for EpiViruSurf-GISAID, at [http://geco.deib.polimi.it/episurf_gisaid_schema/](http://geco.deib.polimi.it/episurf_gisaid_schema/) 
 
 The database schema is partially
 inherited from [ViruSurf](https://doi.org/10.1093/nar/gkaa846). 
@@ -47,7 +47,7 @@ the _epitope_sequence_ is the amino acid sequence of the epitope, starting at po
 _epi_annotation_stop_ of the reference sequence of a given protein referred as _protein_name_;
 the _is_linear_ attribute defines continuous (true) or discontinuous (false) epitopes, composed of amino acid residues that may be located on different protein regions -- brought together by protein folding.
 Finally, we report information on the experiments performed to retrieve the epitope. 
-Each epitope record in EpiSurf may correspond to multiple records from IEDB (each assigned to one single experiment, i.e., assay). Therefore the following four fields can take multiple values:
+Each epitope record in EpiViruSurf may correspond to multiple records from IEDB (each assigned to one single experiment, i.e., assay). Therefore the following four fields can take multiple values:
     *  _assay_ indicates the target of the experiment (allowing values ['T cell', 'B cell', 'MHC ligand']);
     * _assay_type_ indicates the outcome -- considering possibly multiple experiments (we have 'positive', 'negative', and 'both', when positive and negative outcomes were included);
     * _hla_restriction_ (also referred to as 'mhc class')  indicates the list of the class (e.g., 'HLA Class I'), or lists of alleles (e.g., 'HLA-B*35:01, HLA-B*15:01') to which the epitope is restricted---this is relevant only for T-cell and MHC Ligand assays; 
@@ -72,7 +72,7 @@ The _epi\_fragment\_sequence_ contains the amino acid sequence of the single fra
 
 **Sequence population data**
 
-EpiSurf database is fuelled by the same automatic import pipeline that frequently extracts and processes sequences, metadata, and variant information for populating the [ViruSurf](http://gmql.eu/virusurf/) database.
+EpiViruSurf database is fuelled by the same automatic import pipeline that frequently extracts and processes sequences, metadata, and variant information for populating the [ViruSurf](http://gmql.eu/virusurf/) database.
 Specifically, we extract sequences and their metadata from COG-UK and GenBank, whereas we compute amino acid changes according to the following steps.
 
 For each virus species:
@@ -86,14 +86,14 @@ For each sequence:
 * inference of amino acid changes. 
 
 
-Currently, EpiSurf includes sequences from GenBank of SARS-CoV2 and also some SARS-CoV sequences; the pipeline is completed and virus species will be progressively added next. For what concerns SARS-CoV2, we also include sequences from COG-UK. GenBank and COG-UK data are made publicly available and can be freely downloaded and re-distributed. 
+Currently, EpiViruSurf includes sequences from GenBank of SARS-CoV2 and also some SARS-CoV sequences; the pipeline is completed and virus species will be progressively added next. For what concerns SARS-CoV2, we also include sequences from COG-UK. GenBank and COG-UK data are made publicly available and can be freely downloaded and re-distributed. 
 
-Special arrangements have been discussed with GISAID, resulting in a GISAID-enabled version of EpiSurf, at [http://gmql.eu/episurf_gisaid/](http://gmql.eu/episurf_gisaid/). Due to constraints imposed by GISAID, the database exposed in this version lacks the original sequences and certain metadata; moreover, GISAID requires their dataset not to be merged with other datasets. Hence, the two versions of ViruSurf should be used separately, and a certain amount of integration effort must be carried out by the user.
+Special arrangements have been discussed with GISAID, resulting in a GISAID-enabled version of EpiViruSurf, at [http://gmql.eu/epivirusurf_gisaid/](http://gmql.eu/epivirusurf_gisaid/). Due to constraints imposed by GISAID, the database exposed in this version lacks the original sequences and certain metadata; moreover, GISAID requires their dataset not to be merged with other datasets. Hence, the two versions of ViruSurf should be used separately, and a certain amount of integration effort must be carried out by the user.
 
 
 **Epitope data**
 
 We regularly download and process experimental epitope sequences and their metadata. The process is controlled by an automated pipeline that retrieves the DB exports of B cell, T cell, and MHC ligand in the form of CSV files from the [IEDB Database Export site](https://www.iedb.org/database_export_v3.php) at the section ''CSV Metric Export''. 
-After extraction, each file is parsed as regular tabular data, which allows for easy selection of the relevant characteristics. Indeed, the attributes available in our database are copied _as is_ from the origin, with the exception of attributes regarding assays, which are concatenated in a single epitope in EpiSurf and the response_frequency_pos, which is calculated as an aggregation over all the positive assays that derived the epitope.
+After extraction, each file is parsed as regular tabular data, which allows for easy selection of the relevant characteristics. Indeed, the attributes available in our database are copied _as is_ from the origin, with the exception of attributes regarding assays, which are concatenated in a single epitope in EpiViruSurf and the response_frequency_pos, which is calculated as an aggregation over all the positive assays that derived the epitope.
 
 We download and process epitope sequences related to SARS-CoV-2 at a predefined interval of one week, while we process epitopes for all the other viral species available through ViruSurf every six months. Of course, the diversity in update rates reflects the importance of having up-to-date data for each virus in the current situation and is subject to change in the future.
