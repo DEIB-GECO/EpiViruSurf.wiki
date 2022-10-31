@@ -1,5 +1,5 @@
 
-The web interface of EpiSurf is composed of 4 sections, numbered in the figure below with BLACK FRAMES.
+The web interface of EpiViruSurf is composed of 4 sections, numbered in the figure below with BLACK FRAMES.
 
 1. the menu bar, for accessing services, documentation, and predefined example queries; 
 2. [the search interface over sequence metadata attributes](Sequence-population-search); 
