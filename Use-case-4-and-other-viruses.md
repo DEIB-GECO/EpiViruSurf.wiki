@@ -1,4 +1,4 @@
-The focus of EpiSurf is on SARS-CoV-2, however, variation over epitopes of other viral species may be analyzed. 
+The focus of EpiViruSurf is on SARS-CoV-2, however, variation over epitopes of other viral species may be analyzed. 
 On this page, we provide two examples demonstrating such possibility.
 
 
@@ -12,13 +12,13 @@ DENV-1 is generally considered the most severe serotype of the Dengue virus.
 [Chen et al., 2017](https://virologyj.biomedcentral.com/articles/10.1186/s12985-017-0856-8) generated 12 monoclonal antibodies as experimental candidates to develop antibodies neutralizing Dengue Virus serotype 1 (DENV-1). 
 They define an epitope on the domain III of the DENV-1 E protein, spanning from residues 346 and 360 with the sequence TQNGRLITANPIVTD, deemed as a highly conserved region among different genotypes of DENV-1.
 
-The conservation of the epitope can be checked against EpiSurf sequences.
+The conservation of the epitope can be checked against EpiViruSurf sequences.
 We restrict our search to Dengue Virus~1 sequences deposited on Genbank that were collected from human hosts before October 2017 (matching the publication date of the work from Chen et al.).
 We also select only complete sequences to ensure the accuracy of the variation calling algorithm.
 Our query on the system is:
 ```Sequence population search condition: host_taxon_name: ["homo sapiens"], taxon_name: ["dengue virus 1"], collection_date: {"min_val":null,"max_val":"2017-10-02","is_null":false}, is_complete: [true] ```, retrieving a total of 1,665 sequences.
 
-By using Mode 1 of EpiSurf (Custom Epitopes), we then build the target epitope on the E protein with the range 346-360, with the query:
+By using Mode 1 of EpiViruSurf (Custom Epitopes), we then build the target epitope on the E protein with the range 346-360, with the query:
 ```Epitope search condition: protein: "envelope protein e", epitope_name: " DV-1_after_oct_2017", position_range: [346,360]```
 
 As a result, we obtain that 64 of the sequences exhibit at least one mutation (_MUT FREQ_ of 1.06), representing the 3.84% of the total set (_MUT SEQ RATIO_). See figure below.
@@ -58,7 +58,7 @@ The comparison of potential cross-reactive epitopes may provide an opportunity f
 [Alharbi et. al., 2021](https://doi.org/10.1016/j.jksus.2020.101335) present a comparison of the M protein of SARS-CoV-2 with its counterpart Middle East respiratory syndrome coronavirus (MERS-CoV), which is another species of betacoronaviruses.
 A total of four B-cell epitopes were predicted by Alharbi et. al. using [BepiPred](http://www.cbs.dtu.dk/services/BepiPred/) method in IEDB;
 specifically, two for SARS-CoV-2 and two for MERS-CoV. 
-By retrieving the coordinates of the target epitopes -- shown in the following table -- we can use EpiSurf in its Mode 1 to show the statistics of SARS-CoV-2 and MERS-CoV epitopes in the specific Saudi Arabian population. 
+By retrieving the coordinates of the target epitopes -- shown in the following table -- we can use EpiViruSurf in its Mode 1 to show the statistics of SARS-CoV-2 and MERS-CoV epitopes in the specific Saudi Arabian population. 
 
 
 <p align="center">
@@ -66,7 +66,7 @@ By retrieving the coordinates of the target epitopes -- shown in the following t
 </p>
 
 
-We used [EpiSurf](http://gmql.eu/episurf/) to customize MERS-CoV epitopes by using the following query to define the target population: 
+We used [EpiViruSurf](http://gmql.eu/epivirusurf/) to customize MERS-CoV epitopes by using the following query to define the target population: 
 
 ```Sequence population search condition: host_taxon_name: ["homo sapiens"], taxon_name: ["middle east respiratory syndrome-related coronavirus"]```
 leading to select a total of 732 sequences. 
@@ -75,7 +75,7 @@ Then, in the "New custom epitopes" panel we define:
 * the first MERS epitope by using the following query: ```Epitope search condition: protein: "membrane protein", epitope_name: "1. MERS-CoV_0", position_range: [180,188]``` 
 * the second MERS epitope by using: ```Epitope search condition: epitope_name: "2. MERS-CoV_0", protein: "membrane protein", position_range: [200,211]```
 
-For SARS-CoV-2 sequences, we use [EpiSurf-GISAID](HTTP://gmql.eu/episurf_gisaid/), as a higher number of sequences are available for Saudi Arabia
+For SARS-CoV-2 sequences, we use [EpiViruSurf-GISAID](HTTP://gmql.eu/epivirusurf_gisaid/), as a higher number of sequences are available for Saudi Arabia
 We first perform a query to select sequences:
 
 ```Sequence population search condition: host_taxon_name: ["homo sapiens"], country: ["saudi arabia"]```, resulting into 957 sequences. 
