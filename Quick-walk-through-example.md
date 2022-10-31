@@ -1,4 +1,4 @@
-This is a complete example of use of EpiSurf. It should be sufficient to learn using the system. Please let us know if you find anything unclear (you can find our contacts [here](http://geco.deib.polimi.it/virusurf/repo_static/about_episurf.html)).
+This is a complete example of use of EpiViruSurf. It should be sufficient to learn using the system. Please let us know if you find anything unclear (you can find our contacts [here](http://geco.deib.polimi.it/virusurf/repo_static/about_episurf.html)).
 
 You start by selecting a population of sequences of your interest.
 SARS-CoV-2 virus and Homo Sapiens host are pre-selected, as we supposed these are the ones of bigger interest for our users. If you need to change them, please click on the CLEAR YOUR QUERY BUTTON or place the cursor on the text field of the drop-down menu and delete its content.
@@ -19,7 +19,7 @@ After you click on metadata values, we update the number in the footer. Florida 
 
 
 
-Below, you can choose one of the three modes of use of EpiSurf. We will first explain how to use `Mode 2`.
+Below, you can choose one of the three modes of use of EpiViruSurf. We will first explain how to use `Mode 2`.
 <p align="center">
 <img src="images/quick-mode2.jpg" width="700">
 </p>
@@ -129,7 +129,7 @@ If you are interested you can read the full documentation [here](https://github.
 <img src="images/quick14.jpg" width="1000">
 </p>
 
-After clicking on 'Confirm', by default VirusViz opens on its distribution page. On the left, in the 'Highlight region' dropdown you can choose one of the epitopes that were chosen in EpiSurf previously.
+After clicking on 'Confirm', by default VirusViz opens on its distribution page. On the left, in the 'Highlight region' dropdown you can choose one of the epitopes that were chosen in EpiViruSurf previously.
 We visualize a bar plot where the x-axis represents the amino acid positions of a protein, bars' heights represent the number of sequences in the selected populations that feature a change in the bar's position, and epitope position ranges are represented as blue vertical regions.
 
 
