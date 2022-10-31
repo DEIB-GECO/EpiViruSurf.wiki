@@ -2,8 +2,8 @@
 The candidate epitopes are named S14P5, S20P2, S21P2 on the Spike protein, and N4P5 on the N protein.
 [Amrun et al.](https://doi.org/10.1016/j.ebiom.2020.102911) authors studied the conservation of these epitopes across ~17k SARS-CoV-2 sequences publicly available at the time of their writing. They reported a low rate of potential amino acid changes over the epitopes. 
 
-By using EpiSurf [Mode 1](./Custom-epitopes), it is possible to replicate such epitopes as ranges of positions on the proteins, respectively on [553,570], [769,786], [809-826] on Spike and [153-170] on N. 
-These may be checked, for instance, against the EpiSurf sequence population from the USA, of about 205k sequence as of May 9th, 2021.
+By using EpiViruSurf [Mode 1](./Custom-epitopes), it is possible to replicate such epitopes as ranges of positions on the proteins, respectively on [553,570], [769,786], [809-826] on Spike and [153-170] on N. 
+These may be checked, for instance, against the EpiViruSurf sequence population from the USA, of about 205k sequence as of May 9th, 2021.
 
 
 <p align="center">
