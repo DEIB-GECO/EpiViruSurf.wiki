@@ -1,4 +1,4 @@
-The ``Sequence population search`` section serves as a primary tool for querying big amount of viral sequences available in EpiSurf (and in the companion system [ViruSurf](http://gmql.eu/virusurf/)).
+The ``Sequence population search`` section serves as a primary tool for querying big amount of viral sequences available in EpiViruSurf (and in the companion system [ViruSurf](http://gmql.eu/virusurf/)).
 It is based on the choice of a restricted number of attributes that are considered relevant for many genomic sources and are present in most of them.
 The available attributes and their organization are explained in the [Viral Conceptual Model (VCM) paper](https://link.springer.com/chapter/10.1007/978-3-030-62522-1_29), which introduces the conceptualization of our integration effort.
 
