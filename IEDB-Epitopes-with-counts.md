@@ -15,7 +15,7 @@ The selection condition is determined as a conjunction of the filters selected i
 
 
 
-This mode adds to Mode 2 the computation of statistics. It is the most sophisticated use of EpiSurf, and requires a heavier computational load on the back-end (therefore, in addition to selecting small populations, users are also suggested to select a small number of epitopes).
+This mode adds to Mode 2 the computation of statistics. It is the most sophisticated use of EpiViruSurf, and requires a heavier computational load on the back-end (therefore, in addition to selecting small populations, users are also suggested to select a small number of epitopes).
 The specific feature introduced by this mode is the addition of an amino acid filter, which includes:
 * variant position, 
 * type, 
