@@ -21,7 +21,7 @@ The filter selection may be:
 The choice of amino acid filters is supported by a practical add-on
 triggered by the ''Analyze Substitutions'' button, which allows the inspection of the characteristics of a specific replacement from the original into alternative amino acid. Each involved (source or target) residue is characterized by a series of structural categorical properties (such as polarity, charge, and flexibility) and of numerical properties (e.g., molecular weight, hydrophobicity); the pair of residues involved in the change is associated to a measure of its impact (Grantham distance~\cite{grantham1974amino}); a threshold on impact maps a change into radical or conservative categories.
 
-After addition, the new epitope is inserted in a list of user-defined epitopes, which are presented by providing summary information, including its name, creation and refresh date, protein and position range, and virus/host taxon name, number of mutated sequences, and of variants. Current epitopes in the list can be downloaded as JSON files, thereby supporting the possibility of reloading specific files representing the status of saved interaction with EpiSurf; in this way, users may organize and manage the information collected about user-defined epitopes through many sessions of EpiSurf use.
+After addition, the new epitope is inserted in a list of user-defined epitopes, which are presented by providing summary information, including its name, creation and refresh date, protein and position range, and virus/host taxon name, number of mutated sequences, and of variants. Current epitopes in the list can be downloaded as JSON files, thereby supporting the possibility of reloading specific files representing the status of saved interaction with EpiViruSurf; in this way, users may organize and manage the information collected about user-defined epitopes through many sessions of EpiViruSurf use.
 
 Out of the current epitope list, users may:
 * read more information on the epitope (MORE INFO);
@@ -33,7 +33,7 @@ The result table stores all the relevant information on the defined epitopes con
 The table can be downloaded for subsequent data analysis as a CSV  file.
 The last five columns of the table describe:
 1. NUM SEQ POPULATION:
-the number of sequences available in the population where the epitope has been tested in EpiSurf (i.e., matching the filters in the Metadata and Amino Acid Condition columns);
+the number of sequences available in the population where the epitope has been tested in EpiViruSurf (i.e., matching the filters in the Metadata and Amino Acid Condition columns);
 1. NUM MUT SEQ: 
 the number of sequences in the selected population that have at least one amino acid change exactly matching with the epitope position range;
 1. TOT MUT: the number of total amino acid changes exhibited by the full population of sequences (note that any insertion counts for one).
@@ -43,7 +43,7 @@ the ratio of mutated sequences (2) over the total of the selected population (1)
 
 When epitopes have been defined using also an amino acid condition, counters (2) and (3) are computed by considering the fraction of the population that exhibits the specific selected amino acid condition.
 
-By clicking on the  NUM MUT SEQ number, the list of mutated sequences with their metadata is shown in a table. From here, EpiSurf users may invoke VirusViz that will be opened on a variant distribution that considers all the mutated sequences and highlights the chosen epitope.
+By clicking on the  NUM MUT SEQ number, the list of mutated sequences with their metadata is shown in a table. From here, EpiViruSurf users may invoke VirusViz that will be opened on a variant distribution that considers all the mutated sequences and highlights the chosen epitope.
 
 By clicking on the TOT MUT number, the user will open a new panel called ''Epitope mutation statistics'', where the number of mutated sequences can be observed in a custom breakdown, grouping by several attributes concerning location, collection time, and phylogenetic classification methods. 
 A table is generated providing, for each specific amino acid change in a row, the number of sequences exhibiting such change in each formed group.
