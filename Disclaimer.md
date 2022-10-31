@@ -1,8 +1,8 @@
 
-EpiSurf provides users with the maximum flexibility in building groups using filters on metadata.
+EpiViruSurf provides users with the maximum flexibility in building groups using filters on metadata.
 It also provides statistics of amino acid changes exhibited by the sequence in the specific range of selected epitopes. 
 
-We would like our users to use EpiSurf in the correct way, without taking results _as is_ but by considering all the contextual information. 
+We would like our users to use EpiViruSurf in the correct way, without taking results _as is_ but by considering all the contextual information. 
 Please always check that the epitope has been tested on the observed population.
 Please also consider the known source of bias impacting sequence counts.
 
@@ -11,7 +11,7 @@ Please also consider the known source of bias impacting sequence counts.
 
 **Mode 1**
 
-Please mind that for appropriate use of EpiSurf, users should keep in mind that purely position-based considerations are especially useful for B-cell assay epitopes. For T cell/MHC ligand assay, users should consider also HLA restrictions on target populations.
+Please mind that for appropriate use of EpiViruSurf, users should keep in mind that purely position-based considerations are especially useful for B-cell assay epitopes. For T cell/MHC ligand assay, users should consider also HLA restrictions on target populations.
 
 The custom epitope functionality may be exploited in any case, but we invite users to conduct deeper investigation when using epitopes for T cell /MHC ligand assays having a low response frequency (e.g., below 0.2).
 
