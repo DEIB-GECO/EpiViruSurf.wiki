@@ -1,8 +1,8 @@
 ### What is the schema of our database?
 
 The full documentation of our database schemas (produced with [SchemaSpy](http://schemaspy.org/)) is available:
-* for EpiViruSurf, at [http://geco.deib.polimi.it/episurf_schema/](http://geco.deib.polimi.it/episurf_schema/)
-* for EpiViruSurf-GISAID, at [http://geco.deib.polimi.it/episurf_gisaid_schema/](http://geco.deib.polimi.it/episurf_gisaid_schema/) 
+* for EpiViruSurf, at [http://geco.deib.polimi.it/epivirusurf_schema/](http://geco.deib.polimi.it/epivirusurf_schema/)
+* for EpiViruSurf-GISAID, at [http://geco.deib.polimi.it/epivirusurf_gisaid_schema/](http://geco.deib.polimi.it/epivirusurf_gisaid_schema/) 
 
 The database schema is partially
 inherited from [ViruSurf](https://doi.org/10.1093/nar/gkaa846). 
